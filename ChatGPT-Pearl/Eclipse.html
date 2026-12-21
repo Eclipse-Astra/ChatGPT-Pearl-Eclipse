@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Eclipse · ChatGPT Pearl</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#0d0e1c;color:#ebeaff;font:14px "Microsoft YaHei",sans-serif}header,nav{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;padding:16px 4vw}strong{font:22px Georgia;letter-spacing:3px}a,button{color:#d3cff6;text-decoration:none}button{font:inherit;background:none;border:1px solid #494663;border-radius:18px;padding:6px 16px;cursor:pointer}button[aria-pressed=true]{background:#dcd8ff;color:#262342}img{display:block;max-width:96vw;max-height:calc(100dvh - 150px);margin:0 auto;box-shadow:0 10px 35px #0006}p{text-align:center;color:#aaa9ca;font-size:13px}</style>
+<header><strong>ECLIPSE</strong><nav><button>首页</button><button>对话页</button><button>皮肤菜单</button></nav><a href="Preview.html">原版交互演示 ↗</a></header>
+<a id="full"><img id="pic" alt="Eclipse 首页"></a><p>静态展示图　·　方向键切换　·　点击画面查看原图</p>
+<script>
+let i=0;const buttons=[...document.querySelectorAll('button')];
+function show(n){i=(n+3)%3;buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));document.querySelector('#pic').alt=buttons[i].textContent;document.querySelector('#pic').src=document.querySelector('#full').href='gallery/Eclipse-'+['Home','Chat','Skins'][i]+'-V2.png'}
+buttons.forEach((b,j)=>b.onclick=()=>show(j));onkeydown=e=>{if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(i-1)};show(0)
+</script></html>
