@@ -2,6 +2,8 @@
 
 # ChatGPT Pearl · Eclipse
 
+**[English download · ZIP · 7.46 MiB](https://github.com/Eclipse-Astra/ChatGPT-Pearl-Eclipse/raw/refs/heads/main/Pearl-English.zip)**　 ·　 [Windows setup & preview](./English.md)
+
 **Windows 11 x64 上的 ChatGPT / Codex 桌面主题**
 
 钢琴与星河铺在窗口背后，紫白水晶边框沿着输入框和侧栏展开。
