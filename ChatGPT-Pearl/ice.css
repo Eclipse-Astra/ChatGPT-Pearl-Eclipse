@@ -1,11 +1,22 @@
-html{--face:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAwIDEwMCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJhIiB4Mj0iMjAlIiB5Mj0iMTAwJSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIvPjxzdG9wIG9mZnNldD0iLjE2IiBzdG9wLWNvbG9yPSIjYWZhMmUyIi8+PHN0b3Agb2Zmc2V0PSIuMjgiIHN0b3AtY29sb3I9IiNmOGY2ZmYiLz48c3RvcCBvZmZzZXQ9Ii41NCIgc3RvcC1jb2xvcj0iI2FhOWNkNiIvPjxzdG9wIG9mZnNldD0iLjgiIHN0b3AtY29sb3I9IiNlZmZhZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNiNTljZmMiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iYiIgeDI9IjEwMCUiIHkyPSIzNSUiPjxzdG9wIHN0b3AtY29sb3I9IiM5YWM3ZmYiLz48c3RvcCBvZmZzZXQ9Ii4yNSIgc3RvcC1jb2xvcj0id2hpdGUiLz48c3RvcCBvZmZzZXQ9Ii40OSIgc3RvcC1jb2xvcj0iI2ZmYzJkYyIvPjxzdG9wIG9mZnNldD0iLjY4IiBzdG9wLWNvbG9yPSIjZmZmNGI3Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYjlmYmZmIi8+PC9saW5lYXJHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9ImciPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+PC9kZWZzPjxwYXRoIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIuMzIiIGQ9Ik0wIDBMMjUwIDAgMTgwIDEzIDQ3IDggMCA3MlpNMzIwIDBMNTI4IDI4IDYwNCAwIDUxNiAxMlpNODEwIDBMNzIxIDU2IDg3MSAwWk05OTEgMEw5MzUgMTAwIDk4OSA4M1pNMCAxMDBMMTIzIDgzIDMzNyAxMDBaTTQyMiAxMDBMNzU2IDgyIDY0MSAxMDBaIi8+PHBhdGggZmlsbD0iIzk3ODNkYyIgb3BhY2l0eT0iLjIzIiBkPSJNMzkyIDBMNTI3IDI4IDUxMSAxMlpNODc5IDBMNzIwIDU2IDc2OSAzOVpNMCAxMDBMMTczIDgyIDUwIDk5WiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1vcGFjaXR5PSIuODMiIGQ9Ik0zNDQgM0w1MjcgMjggNjA3IDBNODcwIDBMNzI0IDU1TTMxIDk0TDE2OSA4MSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUyNyAyNykgc2NhbGUoOSkiPjxjaXJjbGUgcj0iMSIgZmlsbD0idXJsKCNnKSIvPjxwYXRoIGQ9Ik0tMSAwTC0uMDYgLS4wNiAwIC0xIC4wNiAtLjA2IDEgMCAuMDYgLjA2IDAgMSAtLjA2IC4wNloiIGZpbGw9IndoaXRlIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE2NyA4MSkgc2NhbGUoOCkiPjxjaXJjbGUgcj0iMSIgZmlsbD0idXJsKCNnKSIvPjxwYXRoIGQ9Ik0tMSAwTC0uMDYgLS4wNiAwIC0xIC4wNiAtLjA2IDEgMCAuMDYgLjA2IDAgMSAtLjA2IC4wNloiIGZpbGw9IndoaXRlIi8+PC9nPjwvc3ZnPg==") center/100% 100% no-repeat;--ice-cut:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMTA4MCIgdmlld0JveD0iMCAwIDMwMCAxMDgwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIj4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0iYmFzZSIgeDI9Ii40NSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNmY2ZjZmYiLz48c3RvcCBvZmZzZXQ9Ii4yMSIgc3RvcC1jb2xvcj0iI2U5ZTRmZiIvPjxzdG9wIG9mZnNldD0iLjQiIHN0b3AtY29sb3I9IiNkNWNlZjQiLz48c3RvcCBvZmZzZXQ9Ii42MiIgc3RvcC1jb2xvcj0iI2VlZWFmZSIvPjxzdG9wIG9mZnNldD0iLjgzIiBzdG9wLWNvbG9yPSIjZTFkZGZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYzljNWYwIi8+PC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJmb2ciPjxzdG9wIHN0b3AtY29sb3I9IiNjMGIzZWQiIHN0b3Atb3BhY2l0eT0iLjciLz48c3RvcCBvZmZzZXQ9Ii4wNyIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMyIvPjxzdG9wIG9mZnNldD0iLjQ1IiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4wNiIvPjxzdG9wIG9mZnNldD0iLjgiIHN0b3AtY29sb3I9IiM4YTc0ZDEiIHN0b3Atb3BhY2l0eT0iLjEyIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii40OCIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0iZ2VtIiB4Mj0iLjg0IiB5Mj0iLjkyIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4wNiIvPjxzdG9wIG9mZnNldD0iLjQ4IiBzdG9wLWNvbG9yPSIjOTM5MWQ4IiBzdG9wLW9wYWNpdHk9Ii4xOCIvPjxzdG9wIG9mZnNldD0iLjk1IiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii42NCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGVhcmwiIHgyPSIuMjYiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIi8+PHN0b3Agb2Zmc2V0PSIuMjYiIHN0b3AtY29sb3I9IiNmNWYzZmYiIHN0b3Atb3BhY2l0eT0iLjciLz48c3RvcCBvZmZzZXQ9Ii43IiBzdG9wLWNvbG9yPSIjYzdiNWZiIiBzdG9wLW9wYWNpdHk9Ii4xMyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzgwNzJjOSIgc3RvcC1vcGFjaXR5PSIuMzUiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9ImF1cm9yYSIgeDI9Ii45NSIgeTI9Ii4xNyI+PHN0b3Agc3RvcC1jb2xvcj0id2hpdGUiIHN0b3Atb3BhY2l0eT0iLjEiLz48c3RvcCBvZmZzZXQ9Ii4xOCIgc3RvcC1jb2xvcj0iIzg3ZTNmZiIvPjxzdG9wIG9mZnNldD0iLjM2IiBzdG9wLWNvbG9yPSIjZjdmYmZmIi8+PHN0b3Agb2Zmc2V0PSIuNTciIHN0b3AtY29sb3I9IiNmZmRkYzYiLz48c3RvcCBvZmZzZXQ9Ii43OCIgc3RvcC1jb2xvcj0iI2ZmYzZmMCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E4ODJmZiIgc3RvcC1vcGFjaXR5PSIuMDgiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9ImxpbmUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjE2Ii8+PHN0b3Agb2Zmc2V0PSIuNjYiIHN0b3AtY29sb3I9IndoaXRlIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yIi8+PC9saW5lYXJHcmFkaWVudD4KPHJhZGlhbEdyYWRpZW50IGlkPSJsaWdodCI+PHN0b3Agc3RvcC1jb2xvcj0id2hpdGUiLz48c3RvcCBvZmZzZXQ9Ii4zIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii43MiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD4KPGcgaWQ9ImZsYXJlIj48Y2lyY2xlIHI9IjI2IiBmaWxsPSJ1cmwoI2xpZ2h0KSIvPjxwYXRoIGQ9Ik0tMjYgMEwtMiAtMS40TDAgLTMyTDEuNSAtMS4yTDI2IDBMMS43IDEuNEwwIDMyTC0xLjQgMS4yWiIgZmlsbD0id2hpdGUiLz48cGF0aCBkPSJNLTkgOUw5IC05TS05IC05TDkgOSIgc3Ryb2tlPSIjZmZmIiBvcGFjaXR5PSIuNzYiLz48L2c+CjwvZGVmcz4KPHBhdGggZmlsbD0idXJsKCNiYXNlKSIgZD0iTTAgMEgzMDBWMTA4MEgweiIvPgo8cGF0aCBmaWxsPSJ1cmwoI2ZvZykiIGQ9Ik0wIDBIMzAwVjEwODBIMHoiLz4KPGcgZmlsbD0idXJsKCNnZW0pIj4KPHBhdGggZD0iTTAgMEwyNzYgMTQ1TDIyNSAwWiIvPjxwYXRoIGQ9Ik0wIDBMMzIgMTc4TDI3NiAxNDVaIi8+PHBhdGggZD0iTTMyIDE3OEwwIDMxNEwxMzYgMjY4TDI3NiAxNDVaIi8+CjxwYXRoIGQ9Ik0zMDAgOTVMMTM2IDI2OEwyMzMgMjQwWiIvPjxwYXRoIGQ9Ik0wIDUyMEwyMzMgMjQwTDMwMCAzODZaIi8+PHBhdGggZD0iTTAgNTIwTDMwMCAzODZMOTMgNTg0WiIvPgo8cGF0aCBkPSJNMCA3NzhMOTMgNTg0TDMwMCA2MjBaIi8+PHBhdGggZD0iTTAgNzc4TDMwMCA2MjBMMjcxIDc3MloiLz48cGF0aCBkPSJNMjIgOTQxTDI3MSA3NzJMOTUgMTAxNVoiLz4KPHBhdGggZD0iTTAgMTA4MEw5NSAxMDE1TDI3MSAxMDgwWiIvPjxwYXRoIGQ9Ik05NSAxMDE1TDMwMCA5MDhMMjcxIDc3MloiLz4KPC9nPgo8ZyBmaWxsPSJ1cmwoI3BlYXJsKSI+CjxwYXRoIGQ9Ik0wIDBMMzIgMTc4TDAgMjY5WiIvPjxwYXRoIGQ9Ik0yMjUgMEwyNzYgMTQ1TDMwMCAwWiIvPjxwYXRoIGQ9Ik0yNzYgMTQ1TDIzMyAyNDBMMzAwIDIwM0wzMDAgODhaIi8+CjxwYXRoIGQ9Ik0yMzMgMjQwTDMwMCAyMDNMMzAwIDM4NloiLz48cGF0aCBkPSJNMzAwIDM4NkwzMDAgNTE4TDkzIDU4NFoiLz4KPHBhdGggZD0iTTAgNTIwTDkzIDU4NEwwIDc3OFoiLz48cGF0aCBkPSJNMCA3NzhMMjIgOTQxTDI3MSA3NzJaIi8+PHBhdGggZD0iTTI3MSA3NzJMMzAwIDYyMEwzMDAgOTA4WiIvPgo8cGF0aCBkPSJNMjIgOTQxTDk1IDEwMTVMMCAxMDgwWiIvPjxwYXRoIGQ9Ik05NSAxMDE1TDMwMCA5MDhMMzAwIDEwODBaIi8+CjwvZz4KPGcgb3BhY2l0eT0iLjg3IiBmaWxsPSJ1cmwoI2F1cm9yYSkiPgo8cGF0aCBkPSJNMjM2IDI0NEwyNzcgMTQxTDI5MiAxNTRMMjc5IDE4MVoiLz48cGF0aCBkPSJNMCA2MDVMMzAgNzA0TDEyIDY1N1oiLz48cGF0aCBkPSJNMTIgOTY4TDIzIDk0MUw2OSA5OTNaIi8+CjxwYXRoIGQ9Ik0yODUgODY0TDMwMCA3OTZMMzAwIDkwOEwyNTQgOTM4WiIvPjxwYXRoIGQ9Ik0xNzggMTA4MEwyNDUgMTA0OUwyMTcgMTA4MFoiLz4KPC9nPgo8ZyBmaWxsPSJub25lIiBzdHJva2U9InVybCgjbGluZSkiIHN0cm9rZS13aWR0aD0iMS4zIj4KPHBhdGggZD0iTTAgMEwyNzYgMTQ1TDMyIDE3OE0yMjUgMEwyNzYgMTQ1TDIzMyAyNDBMMTM2IDI2OE0zMDAgODZMMjc2IDE0NUwxMzYgMjY4TDAgMzE0Ii8+CjxwYXRoIGQ9Ik0wIDUyMEwzMDAgMzg2TDkzIDU4NEwwIDUyME05MyA1ODRMMzAwIDYyMEwwIDc3OE0wIDc3OEwyNzEgNzcyTDMwMCA2MjBNMCA5NThMMjcxIDc3Mkw5NSAxMDE1TDMwMCA5MDhNMCAxMDgwTDk1IDEwMTVMMjIgOTQxTDAgNzc4Ii8+CjwvZz4KPGcgZmlsbD0id2hpdGUiIG9wYWNpdHk9Ii43MiI+PHBhdGggZD0iTTI3NiAxNDVMMjMxIDExN0wxNzMgOTBMMjc2IDE0N1oiLz48cGF0aCBkPSJNMjIgOTQxTDE2MiA4NDZMOTYgODk2WiIvPjxwYXRoIGQ9Ik0zMDAgMzg2TDIwMyA0MjdMMjcyIDQwMloiLz48cGF0aCBkPSJNMCA3NzhMNjIgNzQ4TDAgNzgzWiIvPjwvZz4KPHBhdGggZD0iTTAgMTVMOSA0TDI5MiA0TDI5OSAxOEwyOTQgOEwyNTUgMkwxNiAyTDMgOEwzIDQ3MEwwIDQ1MloiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii44NSIvPgo8cGF0aCBkPSJNMjk5IDBMMjkxIDE4MEwyOTcgNDkyTDI5MiA3NDZMMjk4IDEwMzdMMjg2IDEwODBMMzAwIDEwNzBaIiBmaWxsPSJ1cmwoI3BlYXJsKSIvPgo8cGF0aCBkPSJNMjk2IDRWMTA3OE0yIDBWMTA4MCIgc3Ryb2tlPSJ3aGl0ZSIgb3BhY2l0eT0iLjg0IiBzdHJva2Utd2lkdGg9IjEuNSIvPgo8dXNlIGhyZWY9IiNmbGFyZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjc1IDE0NSkgc2NhbGUoMS4yKSIvPjx1c2UgaHJlZj0iI2ZsYXJlIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxOSA2NTkpIHNjYWxlKC41MSkiLz48dXNlIGhyZWY9IiNmbGFyZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjIgOTQxKSBzY2FsZSgxLjEpIi8+PHVzZSBocmVmPSIjZmxhcmUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4MiA5MTEpIHNjYWxlKC41NikiLz4KPC9zdmc+") center/100% 100% no-repeat,linear-gradient(#ebe7ff,#d3cef4);--edge:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzOCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYSIgeDI9IjIwJSIgeTI9IjEwMCUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiLz48c3RvcCBvZmZzZXQ9Ii4xNiIgc3RvcC1jb2xvcj0iI2FmYTJlMiIvPjxzdG9wIG9mZnNldD0iLjI4IiBzdG9wLWNvbG9yPSIjZjhmNmZmIi8+PHN0b3Agb2Zmc2V0PSIuNTQiIHN0b3AtY29sb3I9IiNhYTljZDYiLz48c3RvcCBvZmZzZXQ9Ii44IiBzdG9wLWNvbG9yPSIjZWZmYWZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYjU5Y2ZjIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImIiIHgyPSIxMDAlIiB5Mj0iMzUlIj48c3RvcCBzdG9wLWNvbG9yPSIjOWFjN2ZmIi8+PHN0b3Agb2Zmc2V0PSIuMjUiIHN0b3AtY29sb3I9IndoaXRlIi8+PHN0b3Agb2Zmc2V0PSIuNDkiIHN0b3AtY29sb3I9IiNmZmMyZGMiLz48c3RvcCBvZmZzZXQ9Ii42OCIgc3RvcC1jb2xvcj0iI2ZmZjRiNyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2I5ZmJmZiIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJnIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cGF0aCBmaWxsPSJ1cmwoI2EpIiBkPSJNMCAyMEwyMSAwSDM4TDE4IDE2IDEyIDcwIDM4IDEwMEgyMUwwIDgwWiIvPjxwYXRoIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIuOTIiIGQ9Ik0wIDIwTDIxIDAgMTAgMjEgMCA4MFpNMTAgMjFMMzggMCAxOCAxNlpNMCA4MEwxMiA3MCAyMSAxMDBaIi8+PHBhdGggZmlsbD0iIzgyNmJjNiIgb3BhY2l0eT0iLjQyIiBkPSJNMCA4MEwxOCAxNiAxMCAyMVpNMTIgNzBMMzggMTAwIDIyIDk0WiIvPjxwYXRoIGZpbGw9InVybCgjYikiIG9wYWNpdHk9Ii44NyIgZD0iTTQgODBMMTEgNDggMTIgNzAgMjggOTVaIi8+PHBhdGggc3Ryb2tlPSJ3aGl0ZSIgZmlsbD0ibm9uZSIgZD0iTTM4IDRMMTggMTYgMTIgNzAgMzYgOThNMCA4MEwxMCAyMSAyMSAwIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTEgMjApIHNjYWxlKDEzKSI+PGNpcmNsZSByPSIxIiBmaWxsPSJ1cmwoI2cpIi8+PHBhdGggZD0iTS0xIDBMLS4wNiAtLjA2IDAgLTEgLjA2IC0uMDYgMSAwIC4wNiAuMDYgMCAxIC0uMDYgLjA2WiIgZmlsbD0id2hpdGUiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTUgNzgpIHNjYWxlKDgpIj48Y2lyY2xlIHI9IjEiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNLTEgMEwtLjA2IC0uMDYgMCAtMSAuMDYgLS4wNiAxIDAgLjA2IC4wNiAwIDEgLS4wNiAuMDZaIiBmaWxsPSJ3aGl0ZSIvPjwvZz48L3N2Zz4=") left center/var(--bevel,24px) 100% no-repeat,url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzOCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYSIgeDI9IjIwJSIgeTI9IjEwMCUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiLz48c3RvcCBvZmZzZXQ9Ii4xNiIgc3RvcC1jb2xvcj0iI2FmYTJlMiIvPjxzdG9wIG9mZnNldD0iLjI4IiBzdG9wLWNvbG9yPSIjZjhmNmZmIi8+PHN0b3Agb2Zmc2V0PSIuNTQiIHN0b3AtY29sb3I9IiNhYTljZDYiLz48c3RvcCBvZmZzZXQ9Ii44IiBzdG9wLWNvbG9yPSIjZWZmYWZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYjU5Y2ZjIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImIiIHgyPSIxMDAlIiB5Mj0iMzUlIj48c3RvcCBzdG9wLWNvbG9yPSIjOWFjN2ZmIi8+PHN0b3Agb2Zmc2V0PSIuMjUiIHN0b3AtY29sb3I9IndoaXRlIi8+PHN0b3Agb2Zmc2V0PSIuNDkiIHN0b3AtY29sb3I9IiNmZmMyZGMiLz48c3RvcCBvZmZzZXQ9Ii42OCIgc3RvcC1jb2xvcj0iI2ZmZjRiNyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2I5ZmJmZiIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJnIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzOCAwKSBzY2FsZSgtMSAxKSI+PHBhdGggZmlsbD0idXJsKCNhKSIgZD0iTTAgMjBMMjEgMEgzOEwxOCAxNiAxMiA3MCAzOCAxMDBIMjFMMCA4MFoiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgb3BhY2l0eT0iLjkyIiBkPSJNMCAyMEwyMSAwIDEwIDIxIDAgODBaTTEwIDIxTDM4IDAgMTggMTZaTTAgODBMMTIgNzAgMjEgMTAwWiIvPjxwYXRoIGZpbGw9IiM4MjZiYzYiIG9wYWNpdHk9Ii40MiIgZD0iTTAgODBMMTggMTYgMTAgMjFaTTEyIDcwTDM4IDEwMCAyMiA5NFoiLz48cGF0aCBmaWxsPSJ1cmwoI2IpIiBvcGFjaXR5PSIuODciIGQ9Ik00IDgwTDExIDQ4IDEyIDcwIDI4IDk1WiIvPjxwYXRoIHN0cm9rZT0id2hpdGUiIGZpbGw9Im5vbmUiIGQ9Ik0zOCA0TDE4IDE2IDEyIDcwIDM2IDk4TTAgODBMMTAgMjEgMjEgMCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExIDIwKSBzY2FsZSgxMykiPjxjaXJjbGUgcj0iMSIgZmlsbD0idXJsKCNnKSIvPjxwYXRoIGQ9Ik0tMSAwTC0uMDYgLS4wNiAwIC0xIC4wNiAtLjA2IDEgMCAuMDYgLjA2IDAgMSAtLjA2IC4wNloiIGZpbGw9IndoaXRlIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1IDc4KSBzY2FsZSg4KSI+PGNpcmNsZSByPSIxIiBmaWxsPSJ1cmwoI2cpIi8+PHBhdGggZD0iTS0xIDBMLS4wNiAtLjA2IDAgLTEgLjA2IC0uMDYgMSAwIC4wNiAuMDYgMCAxIC0uMDYgLjA2WiIgZmlsbD0id2hpdGUiLz48L2c+PC9nPjwvc3ZnPg==") right center/var(--bevel,24px) 100% no-repeat;--ice-white:var(--edge),linear-gradient(#bcb2e3,#fff 7%,#ddd9fa 14%,#fff 38%,#f6f4ff 75%,#cec4ee 89%,white 96%,#9486c8)}
-html{
+/* Eclipse Pearl • Project dialogs and native inline editing.
+   Pause these presentation overrides while a dialog or a name editor is open.
+   No listeners, focus manipulation, pseudo-inputs, or list filtering. */
+@scope (html:not(:has(
+  dialog[open]:not([hidden],[aria-hidden="true"],:is([hidden],[aria-hidden="true"],[data-state="closed"],[inert],dialog:not([open])) *),
+  :is([role="dialog"],[role="alertdialog"],[aria-modal="true"]):not([aria-hidden="true"],[hidden],[data-state="closed"],dialog:not([open]),:is([hidden],[aria-hidden="true"],[data-state="closed"],[inert],dialog:not([open])) *),
+  :is([data-sidebar-navigation-root],[data-app-shell-sidebar],.sidebar-navigation,#stage-slideover-sidebar,[data-app-action-sidebar-thread-row],.sidebar-item,nav,aside,.ice-nav,[role="menu"],[data-radix-popper-content-wrapper],[popover]:popover-open,[data-testid*="project" i])
+    :is(input:not([type]),input[type="text"],[contenteditable="true"],[contenteditable="plaintext-only"],[role="textbox"],textarea):not(.ice-demo input:not(:focus),[hidden],[aria-hidden="true"],[disabled],:is([hidden],[aria-hidden="true"],[data-state="closed"],[inert],dialog:not([open])) *,#prompt-textarea,[data-composer-surface-variant] *,[data-composer-surface] *),
+  :is(input,textarea,[contenteditable],[role="textbox"]):is([aria-label*="项目"],[aria-label*="project" i],[placeholder*="项目"],[placeholder*="project" i],[data-testid*="project" i],[aria-label*="重命名"],[aria-label*="rename" i]):not(.ice-demo input:not(:focus),[type="hidden"],[hidden],[aria-hidden="true"],[disabled],:is([hidden],[aria-hidden="true"],[data-state="closed"],[inert],dialog:not([open])) *,#prompt-textarea,[data-composer-surface-variant] *),
+  :is(input:not([type]),input[type="text"],textarea,[contenteditable="true"],[contenteditable="plaintext-only"],[role="textbox"]):focus:not(#prompt-textarea,[data-composer-surface-variant] *,[data-composer-surface] *,.ice-input *)
+))) to (:is(dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],[data-radix-popper-content-wrapper],[role="menu"],[role="listbox"])) {
+html:where(:scope){--face:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAwIDEwMCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJhIiB4Mj0iMjAlIiB5Mj0iMTAwJSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIvPjxzdG9wIG9mZnNldD0iLjE2IiBzdG9wLWNvbG9yPSIjYWZhMmUyIi8+PHN0b3Agb2Zmc2V0PSIuMjgiIHN0b3AtY29sb3I9IiNmOGY2ZmYiLz48c3RvcCBvZmZzZXQ9Ii41NCIgc3RvcC1jb2xvcj0iI2FhOWNkNiIvPjxzdG9wIG9mZnNldD0iLjgiIHN0b3AtY29sb3I9IiNlZmZhZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNiNTljZmMiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iYiIgeDI9IjEwMCUiIHkyPSIzNSUiPjxzdG9wIHN0b3AtY29sb3I9IiM5YWM3ZmYiLz48c3RvcCBvZmZzZXQ9Ii4yNSIgc3RvcC1jb2xvcj0id2hpdGUiLz48c3RvcCBvZmZzZXQ9Ii40OSIgc3RvcC1jb2xvcj0iI2ZmYzJkYyIvPjxzdG9wIG9mZnNldD0iLjY4IiBzdG9wLWNvbG9yPSIjZmZmNGI3Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYjlmYmZmIi8+PC9saW5lYXJHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9ImciPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+PC9kZWZzPjxwYXRoIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIuMzIiIGQ9Ik0wIDBMMjUwIDAgMTgwIDEzIDQ3IDggMCA3MlpNMzIwIDBMNTI4IDI4IDYwNCAwIDUxNiAxMlpNODEwIDBMNzIxIDU2IDg3MSAwWk05OTEgMEw5MzUgMTAwIDk4OSA4M1pNMCAxMDBMMTIzIDgzIDMzNyAxMDBaTTQyMiAxMDBMNzU2IDgyIDY0MSAxMDBaIi8+PHBhdGggZmlsbD0iIzk3ODNkYyIgb3BhY2l0eT0iLjIzIiBkPSJNMzkyIDBMNTI3IDI4IDUxMSAxMlpNODc5IDBMNzIwIDU2IDc2OSAzOVpNMCAxMDBMMTczIDgyIDUwIDk5WiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1vcGFjaXR5PSIuODMiIGQ9Ik0zNDQgM0w1MjcgMjggNjA3IDBNODcwIDBMNzI0IDU1TTMxIDk0TDE2OSA4MSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUyNyAyNykgc2NhbGUoOSkiPjxjaXJjbGUgcj0iMSIgZmlsbD0idXJsKCNnKSIvPjxwYXRoIGQ9Ik0tMSAwTC0uMDYgLS4wNiAwIC0xIC4wNiAtLjA2IDEgMCAuMDYgLjA2IDAgMSAtLjA2IC4wNloiIGZpbGw9IndoaXRlIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE2NyA4MSkgc2NhbGUoOCkiPjxjaXJjbGUgcj0iMSIgZmlsbD0idXJsKCNnKSIvPjxwYXRoIGQ9Ik0tMSAwTC0uMDYgLS4wNiAwIC0xIC4wNiAtLjA2IDEgMCAuMDYgLjA2IDAgMSAtLjA2IC4wNloiIGZpbGw9IndoaXRlIi8+PC9nPjwvc3ZnPg==") center/100% 100% no-repeat;--ice-cut:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMTA4MCIgdmlld0JveD0iMCAwIDMwMCAxMDgwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIj4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0iYmFzZSIgeDI9Ii40NSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNmY2ZjZmYiLz48c3RvcCBvZmZzZXQ9Ii4yMSIgc3RvcC1jb2xvcj0iI2U5ZTRmZiIvPjxzdG9wIG9mZnNldD0iLjQiIHN0b3AtY29sb3I9IiNkNWNlZjQiLz48c3RvcCBvZmZzZXQ9Ii42MiIgc3RvcC1jb2xvcj0iI2VlZWFmZSIvPjxzdG9wIG9mZnNldD0iLjgzIiBzdG9wLWNvbG9yPSIjZTFkZGZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYzljNWYwIi8+PC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJmb2ciPjxzdG9wIHN0b3AtY29sb3I9IiNjMGIzZWQiIHN0b3Atb3BhY2l0eT0iLjciLz48c3RvcCBvZmZzZXQ9Ii4wNyIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMyIvPjxzdG9wIG9mZnNldD0iLjQ1IiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4wNiIvPjxzdG9wIG9mZnNldD0iLjgiIHN0b3AtY29sb3I9IiM4YTc0ZDEiIHN0b3Atb3BhY2l0eT0iLjEyIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii40OCIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0iZ2VtIiB4Mj0iLjg0IiB5Mj0iLjkyIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4wNiIvPjxzdG9wIG9mZnNldD0iLjQ4IiBzdG9wLWNvbG9yPSIjOTM5MWQ4IiBzdG9wLW9wYWNpdHk9Ii4xOCIvPjxzdG9wIG9mZnNldD0iLjk1IiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii42NCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGVhcmwiIHgyPSIuMjYiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIi8+PHN0b3Agb2Zmc2V0PSIuMjYiIHN0b3AtY29sb3I9IiNmNWYzZmYiIHN0b3Atb3BhY2l0eT0iLjciLz48c3RvcCBvZmZzZXQ9Ii43IiBzdG9wLWNvbG9yPSIjYzdiNWZiIiBzdG9wLW9wYWNpdHk9Ii4xMyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzgwNzJjOSIgc3RvcC1vcGFjaXR5PSIuMzUiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9ImF1cm9yYSIgeDI9Ii45NSIgeTI9Ii4xNyI+PHN0b3Agc3RvcC1jb2xvcj0id2hpdGUiIHN0b3Atb3BhY2l0eT0iLjEiLz48c3RvcCBvZmZzZXQ9Ii4xOCIgc3RvcC1jb2xvcj0iIzg3ZTNmZiIvPjxzdG9wIG9mZnNldD0iLjM2IiBzdG9wLWNvbG9yPSIjZjdmYmZmIi8+PHN0b3Agb2Zmc2V0PSIuNTciIHN0b3AtY29sb3I9IiNmZmRkYzYiLz48c3RvcCBvZmZzZXQ9Ii43OCIgc3RvcC1jb2xvcj0iI2ZmYzZmMCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E4ODJmZiIgc3RvcC1vcGFjaXR5PSIuMDgiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9ImxpbmUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjE2Ii8+PHN0b3Agb2Zmc2V0PSIuNjYiIHN0b3AtY29sb3I9IndoaXRlIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yIi8+PC9saW5lYXJHcmFkaWVudD4KPHJhZGlhbEdyYWRpZW50IGlkPSJsaWdodCI+PHN0b3Agc3RvcC1jb2xvcj0id2hpdGUiLz48c3RvcCBvZmZzZXQ9Ii4zIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii43MiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD4KPGcgaWQ9ImZsYXJlIj48Y2lyY2xlIHI9IjI2IiBmaWxsPSJ1cmwoI2xpZ2h0KSIvPjxwYXRoIGQ9Ik0tMjYgMEwtMiAtMS40TDAgLTMyTDEuNSAtMS4yTDI2IDBMMS43IDEuNEwwIDMyTC0xLjQgMS4yWiIgZmlsbD0id2hpdGUiLz48cGF0aCBkPSJNLTkgOUw5IC05TS05IC05TDkgOSIgc3Ryb2tlPSIjZmZmIiBvcGFjaXR5PSIuNzYiLz48L2c+CjwvZGVmcz4KPHBhdGggZmlsbD0idXJsKCNiYXNlKSIgZD0iTTAgMEgzMDBWMTA4MEgweiIvPgo8cGF0aCBmaWxsPSJ1cmwoI2ZvZykiIGQ9Ik0wIDBIMzAwVjEwODBIMHoiLz4KPGcgZmlsbD0idXJsKCNnZW0pIj4KPHBhdGggZD0iTTAgMEwyNzYgMTQ1TDIyNSAwWiIvPjxwYXRoIGQ9Ik0wIDBMMzIgMTc4TDI3NiAxNDVaIi8+PHBhdGggZD0iTTMyIDE3OEwwIDMxNEwxMzYgMjY4TDI3NiAxNDVaIi8+CjxwYXRoIGQ9Ik0zMDAgOTVMMTM2IDI2OEwyMzMgMjQwWiIvPjxwYXRoIGQ9Ik0wIDUyMEwyMzMgMjQwTDMwMCAzODZaIi8+PHBhdGggZD0iTTAgNTIwTDMwMCAzODZMOTMgNTg0WiIvPgo8cGF0aCBkPSJNMCA3NzhMOTMgNTg0TDMwMCA2MjBaIi8+PHBhdGggZD0iTTAgNzc4TDMwMCA2MjBMMjcxIDc3MloiLz48cGF0aCBkPSJNMjIgOTQxTDI3MSA3NzJMOTUgMTAxNVoiLz4KPHBhdGggZD0iTTAgMTA4MEw5NSAxMDE1TDI3MSAxMDgwWiIvPjxwYXRoIGQ9Ik05NSAxMDE1TDMwMCA5MDhMMjcxIDc3MloiLz4KPC9nPgo8ZyBmaWxsPSJ1cmwoI3BlYXJsKSI+CjxwYXRoIGQ9Ik0wIDBMMzIgMTc4TDAgMjY5WiIvPjxwYXRoIGQ9Ik0yMjUgMEwyNzYgMTQ1TDMwMCAwWiIvPjxwYXRoIGQ9Ik0yNzYgMTQ1TDIzMyAyNDBMMzAwIDIwM0wzMDAgODhaIi8+CjxwYXRoIGQ9Ik0yMzMgMjQwTDMwMCAyMDNMMzAwIDM4NloiLz48cGF0aCBkPSJNMzAwIDM4NkwzMDAgNTE4TDkzIDU4NFoiLz4KPHBhdGggZD0iTTAgNTIwTDkzIDU4NEwwIDc3OFoiLz48cGF0aCBkPSJNMCA3NzhMMjIgOTQxTDI3MSA3NzJaIi8+PHBhdGggZD0iTTI3MSA3NzJMMzAwIDYyMEwzMDAgOTA4WiIvPgo8cGF0aCBkPSJNMjIgOTQxTDk1IDEwMTVMMCAxMDgwWiIvPjxwYXRoIGQ9Ik05NSAxMDE1TDMwMCA5MDhMMzAwIDEwODBaIi8+CjwvZz4KPGcgb3BhY2l0eT0iLjg3IiBmaWxsPSJ1cmwoI2F1cm9yYSkiPgo8cGF0aCBkPSJNMjM2IDI0NEwyNzcgMTQxTDI5MiAxNTRMMjc5IDE4MVoiLz48cGF0aCBkPSJNMCA2MDVMMzAgNzA0TDEyIDY1N1oiLz48cGF0aCBkPSJNMTIgOTY4TDIzIDk0MUw2OSA5OTNaIi8+CjxwYXRoIGQ9Ik0yODUgODY0TDMwMCA3OTZMMzAwIDkwOEwyNTQgOTM4WiIvPjxwYXRoIGQ9Ik0xNzggMTA4MEwyNDUgMTA0OUwyMTcgMTA4MFoiLz4KPC9nPgo8ZyBmaWxsPSJub25lIiBzdHJva2U9InVybCgjbGluZSkiIHN0cm9rZS13aWR0aD0iMS4zIj4KPHBhdGggZD0iTTAgMEwyNzYgMTQ1TDMyIDE3OE0yMjUgMEwyNzYgMTQ1TDIzMyAyNDBMMTM2IDI2OE0zMDAgODZMMjc2IDE0NUwxMzYgMjY4TDAgMzE0Ii8+CjxwYXRoIGQ9Ik0wIDUyMEwzMDAgMzg2TDkzIDU4NEwwIDUyME05MyA1ODRMMzAwIDYyMEwwIDc3OE0wIDc3OEwyNzEgNzcyTDMwMCA2MjBNMCA5NThMMjcxIDc3Mkw5NSAxMDE1TDMwMCA5MDhNMCAxMDgwTDk1IDEwMTVMMjIgOTQxTDAgNzc4Ii8+CjwvZz4KPGcgZmlsbD0id2hpdGUiIG9wYWNpdHk9Ii43MiI+PHBhdGggZD0iTTI3NiAxNDVMMjMxIDExN0wxNzMgOTBMMjc2IDE0N1oiLz48cGF0aCBkPSJNMjIgOTQxTDE2MiA4NDZMOTYgODk2WiIvPjxwYXRoIGQ9Ik0zMDAgMzg2TDIwMyA0MjdMMjcyIDQwMloiLz48cGF0aCBkPSJNMCA3NzhMNjIgNzQ4TDAgNzgzWiIvPjwvZz4KPHBhdGggZD0iTTAgMTVMOSA0TDI5MiA0TDI5OSAxOEwyOTQgOEwyNTUgMkwxNiAyTDMgOEwzIDQ3MEwwIDQ1MloiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii44NSIvPgo8cGF0aCBkPSJNMjk5IDBMMjkxIDE4MEwyOTcgNDkyTDI5MiA3NDZMMjk4IDEwMzdMMjg2IDEwODBMMzAwIDEwNzBaIiBmaWxsPSJ1cmwoI3BlYXJsKSIvPgo8cGF0aCBkPSJNMjk2IDRWMTA3OE0yIDBWMTA4MCIgc3Ryb2tlPSJ3aGl0ZSIgb3BhY2l0eT0iLjg0IiBzdHJva2Utd2lkdGg9IjEuNSIvPgo8dXNlIGhyZWY9IiNmbGFyZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjc1IDE0NSkgc2NhbGUoMS4yKSIvPjx1c2UgaHJlZj0iI2ZsYXJlIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxOSA2NTkpIHNjYWxlKC41MSkiLz48dXNlIGhyZWY9IiNmbGFyZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjIgOTQxKSBzY2FsZSgxLjEpIi8+PHVzZSBocmVmPSIjZmxhcmUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4MiA5MTEpIHNjYWxlKC41NikiLz4KPC9zdmc+") center/100% 100% no-repeat,linear-gradient(#ebe7ff,#d3cef4);--edge:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzOCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYSIgeDI9IjIwJSIgeTI9IjEwMCUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiLz48c3RvcCBvZmZzZXQ9Ii4xNiIgc3RvcC1jb2xvcj0iI2FmYTJlMiIvPjxzdG9wIG9mZnNldD0iLjI4IiBzdG9wLWNvbG9yPSIjZjhmNmZmIi8+PHN0b3Agb2Zmc2V0PSIuNTQiIHN0b3AtY29sb3I9IiNhYTljZDYiLz48c3RvcCBvZmZzZXQ9Ii44IiBzdG9wLWNvbG9yPSIjZWZmYWZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYjU5Y2ZjIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImIiIHgyPSIxMDAlIiB5Mj0iMzUlIj48c3RvcCBzdG9wLWNvbG9yPSIjOWFjN2ZmIi8+PHN0b3Agb2Zmc2V0PSIuMjUiIHN0b3AtY29sb3I9IndoaXRlIi8+PHN0b3Agb2Zmc2V0PSIuNDkiIHN0b3AtY29sb3I9IiNmZmMyZGMiLz48c3RvcCBvZmZzZXQ9Ii42OCIgc3RvcC1jb2xvcj0iI2ZmZjRiNyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2I5ZmJmZiIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJnIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cGF0aCBmaWxsPSJ1cmwoI2EpIiBkPSJNMCAyMEwyMSAwSDM4TDE4IDE2IDEyIDcwIDM4IDEwMEgyMUwwIDgwWiIvPjxwYXRoIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIuOTIiIGQ9Ik0wIDIwTDIxIDAgMTAgMjEgMCA4MFpNMTAgMjFMMzggMCAxOCAxNlpNMCA4MEwxMiA3MCAyMSAxMDBaIi8+PHBhdGggZmlsbD0iIzgyNmJjNiIgb3BhY2l0eT0iLjQyIiBkPSJNMCA4MEwxOCAxNiAxMCAyMVpNMTIgNzBMMzggMTAwIDIyIDk0WiIvPjxwYXRoIGZpbGw9InVybCgjYikiIG9wYWNpdHk9Ii44NyIgZD0iTTQgODBMMTEgNDggMTIgNzAgMjggOTVaIi8+PHBhdGggc3Ryb2tlPSJ3aGl0ZSIgZmlsbD0ibm9uZSIgZD0iTTM4IDRMMTggMTYgMTIgNzAgMzYgOThNMCA4MEwxMCAyMSAyMSAwIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTEgMjApIHNjYWxlKDEzKSI+PGNpcmNsZSByPSIxIiBmaWxsPSJ1cmwoI2cpIi8+PHBhdGggZD0iTS0xIDBMLS4wNiAtLjA2IDAgLTEgLjA2IC0uMDYgMSAwIC4wNiAuMDYgMCAxIC0uMDYgLjA2WiIgZmlsbD0id2hpdGUiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTUgNzgpIHNjYWxlKDgpIj48Y2lyY2xlIHI9IjEiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNLTEgMEwtLjA2IC0uMDYgMCAtMSAuMDYgLS4wNiAxIDAgLjA2IC4wNiAwIDEgLS4wNiAuMDZaIiBmaWxsPSJ3aGl0ZSIvPjwvZz48L3N2Zz4=") left center/var(--bevel,24px) 100% no-repeat,url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzOCAxMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYSIgeDI9IjIwJSIgeTI9IjEwMCUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiLz48c3RvcCBvZmZzZXQ9Ii4xNiIgc3RvcC1jb2xvcj0iI2FmYTJlMiIvPjxzdG9wIG9mZnNldD0iLjI4IiBzdG9wLWNvbG9yPSIjZjhmNmZmIi8+PHN0b3Agb2Zmc2V0PSIuNTQiIHN0b3AtY29sb3I9IiNhYTljZDYiLz48c3RvcCBvZmZzZXQ9Ii44IiBzdG9wLWNvbG9yPSIjZWZmYWZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYjU5Y2ZjIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImIiIHgyPSIxMDAlIiB5Mj0iMzUlIj48c3RvcCBzdG9wLWNvbG9yPSIjOWFjN2ZmIi8+PHN0b3Agb2Zmc2V0PSIuMjUiIHN0b3AtY29sb3I9IndoaXRlIi8+PHN0b3Agb2Zmc2V0PSIuNDkiIHN0b3AtY29sb3I9IiNmZmMyZGMiLz48c3RvcCBvZmZzZXQ9Ii42OCIgc3RvcC1jb2xvcj0iI2ZmZjRiNyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2I5ZmJmZiIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJnIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzOCAwKSBzY2FsZSgtMSAxKSI+PHBhdGggZmlsbD0idXJsKCNhKSIgZD0iTTAgMjBMMjEgMEgzOEwxOCAxNiAxMiA3MCAzOCAxMDBIMjFMMCA4MFoiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgb3BhY2l0eT0iLjkyIiBkPSJNMCAyMEwyMSAwIDEwIDIxIDAgODBaTTEwIDIxTDM4IDAgMTggMTZaTTAgODBMMTIgNzAgMjEgMTAwWiIvPjxwYXRoIGZpbGw9IiM4MjZiYzYiIG9wYWNpdHk9Ii40MiIgZD0iTTAgODBMMTggMTYgMTAgMjFaTTEyIDcwTDM4IDEwMCAyMiA5NFoiLz48cGF0aCBmaWxsPSJ1cmwoI2IpIiBvcGFjaXR5PSIuODciIGQ9Ik00IDgwTDExIDQ4IDEyIDcwIDI4IDk1WiIvPjxwYXRoIHN0cm9rZT0id2hpdGUiIGZpbGw9Im5vbmUiIGQ9Ik0zOCA0TDE4IDE2IDEyIDcwIDM2IDk4TTAgODBMMTAgMjEgMjEgMCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExIDIwKSBzY2FsZSgxMykiPjxjaXJjbGUgcj0iMSIgZmlsbD0idXJsKCNnKSIvPjxwYXRoIGQ9Ik0tMSAwTC0uMDYgLS4wNiAwIC0xIC4wNiAtLjA2IDEgMCAuMDYgLjA2IDAgMSAtLjA2IC4wNloiIGZpbGw9IndoaXRlIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1IDc4KSBzY2FsZSg4KSI+PGNpcmNsZSByPSIxIiBmaWxsPSJ1cmwoI2cpIi8+PHBhdGggZD0iTS0xIDBMLS4wNiAtLjA2IDAgLTEgLjA2IC0uMDYgMSAwIC4wNiAuMDYgMCAxIC0uMDYgLjA2WiIgZmlsbD0id2hpdGUiLz48L2c+PC9nPjwvc3ZnPg==") right center/var(--bevel,24px) 100% no-repeat;--ice-white:var(--edge),linear-gradient(#bcb2e3,#fff 7%,#ddd9fa 14%,#fff 38%,#f6f4ff 75%,#cec4ee 89%,white 96%,#9486c8)}
+html:where(:scope){
  --ice-ink:#20184a;--ice-dim:.39;--ice-haze:0px;
 
  --ice-rim:inset 0 1px 1px #fff,inset 0 -2px 3px #fff9,inset 3px 0 4px #fff9,inset -3px 0 4px #cfbfff,0 5px 18px #28164b38;
 
 }
-html body{background:#0e1222!important}
+html:where(:scope) body{background:#0e1222!important}
 :is([data-app-shell-frame],body:has(#thread) #thread,body:has(#thread) main,body:has(#sidebar-header) main,body:has(#stage-slideover-sidebar) main,main.ice-demo){
  color:#f4f2ff!important;
  --main-surface-primary:transparent;--color-surface:transparent;--text-primary:#fcfaff;--text-secondary:#d4ccf1;--color-text:#f9f7ff;
@@ -29,7 +40,7 @@ html body{background:#0e1222!important}
 :is([data-composer-surface-variant],form:has(#prompt-textarea),.ice-input) :is(button,textarea,[contenteditable=true]){color:var(--ice-ink)!important;caret-color:#5b209d}
 :is(#composer-submit-button,[data-testid="send-button"],.ice-input .send){background:radial-gradient(circle at 28% 20%,#f9f5ff,#a579e1 18%,#6932ad 65%,#c2a8ff)!important;color:white!important;border:1px solid white;box-shadow:0 2px 7px #56248466}
 
-@media print{html body,main,#thread{background:white!important;color:black!important}}
+@media print{html:where(:scope) body,main,#thread{background:white!important;color:black!important}}
 
 .ice-input textarea::placeholder{color:#58447a}body.off .ice-input textarea::placeholder{color:#ddd} .ice-nav a{border-radius:11px} .ice-nav a:hover{cursor:pointer} .ice-nav a[aria-current=page]{position:relative} .ice-nav a[aria-current=page]::before{content:"✧";color:#632cac}
 
@@ -37,155 +48,236 @@ html body{background:#0e1222!important}
 [data-app-shell-frame] :is([data-app-shell-surface-backing],[data-app-shell-page-surface=true],[data-app-action-timeline-scroll]){background:transparent!important}
 [data-app-shell-frame] [data-app-shell-page-surface=true] :is(.bg-token-main-surface-primary,.bg-surface):has([data-app-action-timeline-scroll]){background:transparent!important}
 
-html body :is([data-app-action-sidebar-thread-selected=true],.ice-nav [aria-current=page]){--bevel:17px;box-shadow:0 3px 8px #35206455,inset 0 0 2px white!important;border-radius:9px!important}
-html body :is([data-composer-surface-variant],form:has(#prompt-textarea) [data-composer-surface],form:has(#prompt-textarea):not(:has([data-composer-surface])),.ice-input){background:var(--edge),var(--face),linear-gradient(#fff 0%,#b6a7e4 4%,#efeaff 9%,#ccc4f1 55%,#e6e2ff 89%,#af99ed 95%,white 99%)!important;border-radius:16px!important;min-height:76px;--composer-layout-surface-background:transparent;--color-surface-elevated-secondary:transparent;--composer-surface-border-radius:16px;--composer-single-line-radius:16px;box-shadow:inset 0 0 5px #fff,0 3px 16px #08072088,0 0 9px #d8cbff77!important}
-html body :is([data-composer-surface-variant],form:has(#prompt-textarea) [data-composer-surface],form:has(#prompt-textarea):not(:has([data-composer-surface])),.ice-input) :is([data-composer-trailing-controls],[class*="ComposerLayoutFooter-"],[class*="ComposerSurface-"],[class*="JoinedBody-"]){background:transparent!important;box-shadow:none!important}
-html body :is([data-composer-surface-variant],form:has(#prompt-textarea) [data-composer-surface],form:has(#prompt-textarea):not(:has([data-composer-surface])),.ice-input) :is(button,textarea,[contenteditable=true],button span,button svg){color:#241851!important}
-html body :is([data-composer-surface-variant],form:has(#prompt-textarea) [data-composer-surface],form:has(#prompt-textarea):not(:has([data-composer-surface])),.ice-input) :is(#composer-submit-button,[data-testid="send-button"],.send,button[aria-label="发送"],button[aria-label="发送消息"]){background:radial-gradient(circle at 28% 15%,white,#b895ff 16%,#6732b2 65%,#b399ff)!important;color:white!important;box-shadow:0 2px 6px #42207d80,inset 0 0 2px #fff!important}
-html body :is([data-composer-surface-variant],form:has(#prompt-textarea) [data-composer-surface],form:has(#prompt-textarea):not(:has([data-composer-surface])),.ice-input) :is(#composer-submit-button,[data-testid="send-button"],button[aria-label="发送"],button[aria-label="发送消息"]) svg{color:white!important}
-html body [data-user-message-bubble]{--bevel:16px;background:var(--edge),var(--face),linear-gradient(#ab93df,#52347eea 19%,#493078ef 78%,#ab96dc)!important;border-radius:13px!important;padding-inline:20px}
-html body.off :is(.ice-input,header,nav,a,p){background:#21212a!important;color:white!important;box-shadow:none!important}
-html body.off .ice-input :is(button,textarea){color:white!important}
+html:where(:scope) body :is([data-app-action-sidebar-thread-selected=true],.ice-nav [aria-current=page]){--bevel:17px;box-shadow:0 3px 8px #35206455,inset 0 0 2px white!important;border-radius:9px!important}
+html:where(:scope) body :is([data-composer-surface-variant],form:has(#prompt-textarea) [data-composer-surface],form:has(#prompt-textarea):not(:has([data-composer-surface])),.ice-input){background:var(--edge),var(--face),linear-gradient(#fff 0%,#b6a7e4 4%,#efeaff 9%,#ccc4f1 55%,#e6e2ff 89%,#af99ed 95%,white 99%)!important;border-radius:16px!important;min-height:76px;--composer-layout-surface-background:transparent;--color-surface-elevated-secondary:transparent;--composer-surface-border-radius:16px;--composer-single-line-radius:16px;box-shadow:inset 0 0 5px #fff,0 3px 16px #08072088,0 0 9px #d8cbff77!important}
+html:where(:scope) body :is([data-composer-surface-variant],form:has(#prompt-textarea) [data-composer-surface],form:has(#prompt-textarea):not(:has([data-composer-surface])),.ice-input) :is([data-composer-trailing-controls],[class*="ComposerLayoutFooter-"],[class*="ComposerSurface-"],[class*="JoinedBody-"]){background:transparent!important;box-shadow:none!important}
+html:where(:scope) body :is([data-composer-surface-variant],form:has(#prompt-textarea) [data-composer-surface],form:has(#prompt-textarea):not(:has([data-composer-surface])),.ice-input) :is(button,textarea,[contenteditable=true],button span,button svg){color:#241851!important}
+html:where(:scope) body :is([data-composer-surface-variant],form:has(#prompt-textarea) [data-composer-surface],form:has(#prompt-textarea):not(:has([data-composer-surface])),.ice-input) :is(#composer-submit-button,[data-testid="send-button"],.send,button[aria-label="发送"],button[aria-label="发送消息"]){background:radial-gradient(circle at 28% 15%,white,#b895ff 16%,#6732b2 65%,#b399ff)!important;color:white!important;box-shadow:0 2px 6px #42207d80,inset 0 0 2px #fff!important}
+html:where(:scope) body :is([data-composer-surface-variant],form:has(#prompt-textarea) [data-composer-surface],form:has(#prompt-textarea):not(:has([data-composer-surface])),.ice-input) :is(#composer-submit-button,[data-testid="send-button"],button[aria-label="发送"],button[aria-label="发送消息"]) svg{color:white!important}
+html:where(:scope) body [data-user-message-bubble]{--bevel:16px;background:var(--edge),var(--face),linear-gradient(#ab93df,#52347eea 19%,#493078ef 78%,#ab96dc)!important;border-radius:13px!important;padding-inline:20px}
+html:where(:scope) body.off :is(.ice-input,header,nav,a,p){background:#21212a!important;color:white!important;box-shadow:none!important}
+html:where(:scope) body.off .ice-input :is(button,textarea){color:white!important}
 
 /* Set the jewel directly on the white crystal. Don't occupy the app's own pseudo-elements. */
-html body :is([data-app-action-sidebar-thread-selected=true],.sidebar-item[aria-current=page],#stage-slideover-sidebar a[aria-current=page],#stage-slideover-sidebar a[data-active=true],.ice-nav a[aria-current=page]){
+html:where(:scope) body :is([data-app-action-sidebar-thread-selected=true],.sidebar-item[aria-current=page],#stage-slideover-sidebar a[aria-current=page],#stage-slideover-sidebar a[data-active=true],.ice-nav a[aria-current=page]){
  --bevel:16px;
  background:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PGRlZnM+CjxyYWRpYWxHcmFkaWVudCBpZD0iYSIgY3g9Ii4zNSIgY3k9Ii4yIiByPSIuNzciPjxzdG9wIHN0b3AtY29sb3I9IiNmNWVmZmYiLz48c3RvcCBvZmZzZXQ9Ii4yNSIgc3RvcC1jb2xvcj0iI2Q4YWJmZiIvPjxzdG9wIG9mZnNldD0iLjY2IiBzdG9wLWNvbG9yPSIjODA0NWQ1Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMzcxNjcxIi8+PC9yYWRpYWxHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJiIiB4Mj0iMC4zIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzc2NGNiZSIvPjxzdG9wIG9mZnNldD0iLjM2IiBzdG9wLWNvbG9yPSIjZmZmIi8+PHN0b3Agb2Zmc2V0PSIuNzUiIHN0b3AtY29sb3I9IiM5YzZiY2MiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiLz48L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM+PGNpcmNsZSBjeD0iMTYiIGN5PSIxNyIgcj0iMTQiIGZpbGw9InVybCgjYikiLz48cGF0aCBkPSJNNiAxMEwxMyA1IDIxIDYgMjcgMTMgMjYgMjEgMjAgMjcgMTEgMjcgNSAyMFoiIGZpbGw9InVybCgjYSkiLz4KPHBhdGggZmlsbD0iIzU2MjA5OCIgZD0iTTYgMTBMMTMgNSAxMSAxMiA1IDIwWk0yMSA2TDI3IDEzIDIwIDEyIDEzIDVaIi8+PHBhdGggZmlsbD0iI2E4NjlmZSIgZD0iTTIwIDEyTDI3IDEzIDI2IDIxIDIxIDIwWk01IDIwTDExIDE5IDIwIDI3IDExIDI3WiIvPjxwYXRoIGZpbGw9IiNmOWRiZmYiIGQ9Ik0xMyA1TDIwIDEyIDExIDEyWk01IDIwTDExIDEyIDExIDE5Wk0yNiAyMUwyMCAyNyAyMSAyMFoiLz48cGF0aCBkPSJNMTEgMTJMMjAgMTIgMjEgMjAgMTEgMTlaIiBmaWxsPSIjNzIyNmM2Ii8+PHBhdGggZD0iTTIxIDIwTDIwIDI3IDExIDE5WiIgZmlsbD0iI2NkOTRmZiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xMSAzTDEyIDEwIDE5IDExIDEyIDEyIDExIDE5IDEwIDEyIDMgMTEgMTAgMTBaIi8+PGNpcmNsZSBjeD0iMjEiIGN5PSIyMSIgcj0iMS42IiBmaWxsPSIjZmZmIi8+PC9zdmc+") right 40px center/18px 18px no-repeat,var(--ice-white)!important;
  color:#24134e!important;border-radius:9px!important;outline-offset:-2px!important;
  box-shadow:0 3px 8px #39216550,inset 0 0 2px white!important
 }
-html body :is([data-app-action-sidebar-thread-selected=true],.sidebar-item[aria-current=page],#stage-slideover-sidebar a[aria-current=page],#stage-slideover-sidebar a[data-active=true],.ice-nav a[aria-current=page]) :is([data-app-action-sidebar-thread-title],.truncate){padding-inline-end:62px}
-html body .ice-input textarea::placeholder,html body [data-composer-surface-variant] [data-placeholder]::before{color:#4a3972!important;opacity:1!important}
+html:where(:scope) body :is([data-app-action-sidebar-thread-selected=true],.sidebar-item[aria-current=page],#stage-slideover-sidebar a[aria-current=page],#stage-slideover-sidebar a[data-active=true],.ice-nav a[aria-current=page]) :is([data-app-action-sidebar-thread-title],[data-app-action-sidebar-thread-row] .truncate,.ice-nav .truncate){padding-inline-end:62px}
+html:where(:scope) body .ice-input textarea::placeholder,html:where(:scope) body [data-composer-surface-variant] [data-placeholder]::before{color:#4a3972!important;opacity:1!important}
 [data-composer-surface-variant] [contenteditable=true] p.is-editor-empty::before,
 [data-composer-surface-variant] [contenteditable=true] .is-empty::before,
 [data-composer-surface-variant] textarea::placeholder{color:#4a3972!important;opacity:1!important}
 
 /* Eclipse Clear. A titlebar wrapper can contain an entire conversation. */
 @media screen {
-html body :is([data-window-titlebar],[data-app-shell-titlebar],[data-app-shell-main-titlebar],[data-app-shell-inline-titlebar],#page-header,[data-app-shell-application-menu-bar=true],[data-app-shell-titlebar-strip],header:has([data-right-window-controls])):not([data-app-shell-frame]):not(:has([data-app-shell-frame],[data-app-action-timeline-scroll],[data-message-author-role],.markdown,#thread,[data-composer-surface-variant],[contenteditable=true])){
+html:where(:scope) body :is([data-window-titlebar],[data-app-shell-titlebar],[data-app-shell-main-titlebar],[data-app-shell-inline-titlebar],#page-header,[data-app-shell-application-menu-bar=true],[data-app-shell-titlebar-strip],header:has([data-right-window-controls])):not([data-app-shell-frame]):not(:has([data-app-shell-frame],[data-app-action-timeline-scroll],[data-message-author-role],.markdown,#thread,[data-composer-surface-variant],[contenteditable=true])){
  --aurora-top:painted!important;--text-primary:#201745;--text-secondary:#423062;
  background:var(--face),linear-gradient(175deg,#fafaff,#d5cbf6 45%,#eceaff 90%)!important;
- color:#201745!important;box-shadow:inset 0 1px 1px white,inset 0 -1px 1px #ac9ed7!important;
+ color:var(--pr-title,#201745)!important;box-shadow:inset 0 1px 1px white,inset 0 -1px 1px #ac9ed7!important;
 }
-html body :is([data-window-titlebar],[data-app-shell-titlebar],[data-app-shell-main-titlebar],[data-app-shell-inline-titlebar],#page-header,[data-app-shell-application-menu-bar=true],[data-app-shell-titlebar-strip],header:has([data-right-window-controls])):not(:has([data-app-action-timeline-scroll],.markdown,#thread,[data-message-author-role],[contenteditable=true])) :is(a,button,[role=button],span,svg,[role=menuitem]):not([role=menu] *,[role=dialog] *){
- color:#24164c!important;text-shadow:none!important;-webkit-text-fill-color:currentColor!important
+html:where(:scope) body :is([data-window-titlebar],[data-app-shell-titlebar],[data-app-shell-main-titlebar],[data-app-shell-inline-titlebar],#page-header,[data-app-shell-application-menu-bar=true],[data-app-shell-titlebar-strip],header:has([data-right-window-controls])):not(:has([data-app-action-timeline-scroll],.markdown,#thread,[data-message-author-role],[contenteditable=true])) :is(a,button,[role=button],span,svg,[role=menuitem]):not([role=menu] *,[role=dialog] *){
+ color:var(--pr-top,#24164c)!important;text-shadow:none!important;-webkit-text-fill-color:currentColor!important
 }
-html body :is([data-app-action-timeline-scroll],#thread,[data-message-author-role=assistant],.markdown,.ice-reply){
+html:where(:scope) body :is([data-app-action-timeline-scroll],#thread,[data-message-author-role=assistant],.markdown,.ice-reply){
  --text-primary:#fff!important;--text-secondary:#e4e4fa!important;--text-tertiary:#d5d6f2!important;--color-text:#fff!important;
  --color-text-primary:#fff!important;--color-text-secondary:#e4e4fa!important;--color-text-tertiary:#d5d6f2!important;
  --tw-prose-body:#fff;--tw-prose-headings:#fff;--tw-prose-bold:#fff;--tw-prose-links:#aff3ff;
  color:#fff!important;-webkit-text-fill-color:currentColor!important;text-shadow:none!important
 }
 /* Tint only behind replies, including the piano highlights. Avoid changing scroll measurements. */
-html body :is(.ice-reply,[data-message-author-role=assistant],.markdown:not([data-message-author-role] *, .ice-reply *, .markdown *)):not(pre *,[role=dialog] *,[data-user-message-bubble] *,[data-composer-surface-variant] *){
+html:where(:scope) body :is(.ice-reply,[data-message-author-role=assistant],.markdown:not([data-message-author-role] *, .ice-reply *, .markdown *)):not(pre *,[role=dialog] *,[data-user-message-bubble] *,[data-composer-surface-variant] *){
  background:linear-gradient(110deg,rgba(14,18,42,.81),rgba(20,22,53,.73))!important;
  box-shadow:0 0 0 9px rgba(15,19,44,.76),0 5px 20px 6px #080a1c29!important;border-radius:9px!important;
 }
-html body :is([data-app-action-timeline-scroll],#thread,.markdown,.ice-reply,[data-message-author-role=assistant])
+html:where(:scope) body :is([data-app-action-timeline-scroll],#thread,.markdown,.ice-reply,[data-message-author-role=assistant])
  :is(p,li,h1,h2,h3,h4,h5,h6,td,th,strong,b,i,em,blockquote,summary,small,dt,dd,figcaption,.prose,.markdown,[class*="text-token-"],[class*="text-primary"],[class*="text-secondary"],[class*="text-tertiary"],[class*="text-muted"],[data-testid*="attachment"],[data-testid*="file"],[data-app-action-timeline-item],.truncate):not(:where(pre *,[role=dialog] *,[role=menu] *,[role=listbox] *,[data-composer-surface-variant] *,[contenteditable] *,#thread-bottom-container *,[data-user-message-bubble] *,[data-message-author-role=user] *)){
  color:#fff!important;-webkit-text-fill-color:currentColor!important;text-shadow:none!important;
 }
-html body :is([data-app-action-timeline-scroll],#thread,.markdown,.ice-reply,[data-message-author-role=assistant]) :is(a[href],a[href] span):not([role=menu] *,[role=dialog] *){color:#bcefff!important;text-decoration:underline;text-underline-offset:3px}
-html body :is([data-app-action-timeline-scroll],#thread,.markdown,.ice-reply,[data-message-author-role=assistant]) :is(code:not(pre code),kbd){background:#303358!important;color:#f6f1ff!important;text-shadow:none!important}
-html body :is([data-app-action-timeline-scroll],#thread,.markdown,.ice-reply,[data-message-author-role=assistant]) :is(button,[role=button],[role=toolbar],button span,button svg,[role=button] svg,[role=button] span,[role=toolbar] svg,[data-testid*="file"] svg,[data-testid*="file"] span):not(:where([data-composer-surface-variant] *,form *,#thread-bottom-container *,[role=dialog] *,[role=menu] *,[role=listbox] *,[data-sidebar-navigation-root] *)){
+html:where(:scope) body :is([data-app-action-timeline-scroll],#thread,.markdown,.ice-reply,[data-message-author-role=assistant]) :is(a[href],a[href] span):not([role=menu] *,[role=dialog] *){color:#bcefff!important;text-decoration:underline;text-underline-offset:3px}
+html:where(:scope) body :is([data-app-action-timeline-scroll],#thread,.markdown,.ice-reply,[data-message-author-role=assistant]) :is(code:not(pre code),kbd){background:#303358!important;color:#f6f1ff!important;text-shadow:none!important}
+html:where(:scope) body :is([data-app-action-timeline-scroll],#thread,.markdown,.ice-reply,[data-message-author-role=assistant]) :is(button,[role=button],[role=toolbar],button span,button svg,[role=button] svg,[role=button] span,[role=toolbar] svg,[data-testid*="file"] svg,[data-testid*="file"] span):not(:where([data-composer-surface-variant] *,form *,#thread-bottom-container *,[role=dialog] *,[role=menu] *,[role=listbox] *,[data-sidebar-navigation-root] *)){
  color:#f7f5ff!important;-webkit-text-fill-color:currentColor!important;text-shadow:none!important;
 }
-html body :is([data-app-action-timeline-scroll],#thread,.ice-reply,[data-message-author-role=assistant])
+html:where(:scope) body :is([data-app-action-timeline-scroll],#thread,.ice-reply,[data-message-author-role=assistant])
  :is(button:has(svg),[role=button]:has(svg),[data-testid*="file-card"],[data-testid*="attachment-card"],.ice-tool):not(:where([data-composer-surface-variant] *,form *,#thread-bottom-container *,[role=dialog] *,[role=menu] *,[role=listbox] *,[data-sidebar-navigation-root] *,pre *)){
  background-color:#222440eb!important;box-shadow:inset 0 0 0 1px #dcd4ff69!important;border-radius:9px;
 }
-html body :is([data-app-action-timeline-scroll],#thread,.ice-reply) :is(button,[role=button]):not([disabled],[aria-disabled=true],form *,[role=menu] *,[role=dialog] *,[data-composer-surface-variant] *):hover{background-color:#5c409a!important;color:white!important}
-html body :is([data-app-action-timeline-scroll],.ice-reply,[data-app-shell-titlebar],.ice-input,[data-composer-surface-variant]) :is(button,a,[role=button]):focus-visible{outline:2px solid #9f85fa!important;outline-offset:2px}
-html body :is([data-user-message-bubble],.user-message-bubble-color,[data-message-author-role=user]) :is(p,span,div,b,strong),html body [data-user-message-bubble]{color:#fff!important;text-shadow:none!important;-webkit-text-fill-color:currentColor!important}
+html:where(:scope) body :is([data-app-action-timeline-scroll],#thread,.ice-reply) :is(button,[role=button]):not([disabled],[aria-disabled=true],form *,[role=menu] *,[role=dialog] *,[data-composer-surface-variant] *):hover{background-color:#5c409a!important;color:white!important}
+html:where(:scope) body :is([data-app-action-timeline-scroll],.ice-reply,[data-app-shell-titlebar],.ice-input,[data-composer-surface-variant]) :is(button,a,[role=button]):focus-visible{outline:2px solid #9f85fa!important;outline-offset:2px}
+html:where(:scope) body :is([data-user-message-bubble],.user-message-bubble-color,[data-message-author-role=user]) :is(p,span,div,b,strong),html:where(:scope) body [data-user-message-bubble]{color:#fff!important;text-shadow:none!important;-webkit-text-fill-color:currentColor!important}
 /* Crisp ink for the pale controls. Avoid inheriting prose shadows and webkit fill. */
-html body :is([data-composer-surface-variant],[data-composer-surface],#thread-bottom-container,form:has(#prompt-textarea),.ice-input,[data-sidebar-navigation-root],.sidebar-navigation,#stage-slideover-sidebar,.ice-nav){
- --text-primary:#211540!important;--text-secondary:#423065!important;--text-tertiary:#493b6c!important;
- --color-text-primary:#211540!important;--color-text-secondary:#423065!important;--color-text:#211540!important;
- color:#211540!important;text-shadow:none!important;-webkit-text-fill-color:currentColor!important
+html:where(:scope) body :is([data-composer-surface-variant],[data-composer-surface],#thread-bottom-container,form:has(#prompt-textarea),.ice-input,[data-sidebar-navigation-root],.sidebar-navigation,#stage-slideover-sidebar,.ice-nav){
+ --text-primary:var(--pr-ink,#211540)!important;--text-secondary:#423065!important;--text-tertiary:#493b6c!important;
+ --color-text-primary:var(--pr-ink,#211540)!important;--color-text-secondary:#423065!important;--color-text:var(--pr-ink,#211540)!important;
+ color:var(--pr-ink,#211540)!important;text-shadow:none!important;-webkit-text-fill-color:currentColor!important
 }
-html body :is([data-composer-surface-variant],[data-composer-surface],form:has(#prompt-textarea),.ice-input,[data-sidebar-navigation-root],.sidebar-navigation,#stage-slideover-sidebar,.ice-nav)
+html:where(:scope) body :is([data-composer-surface-variant],[data-composer-surface],form:has(#prompt-textarea),.ice-input,[data-sidebar-navigation-root],.sidebar-navigation,#stage-slideover-sidebar,.ice-nav)
  :is([contenteditable],#prompt-textarea,textarea,p,span,button,button span,a,svg,[role=button],[data-app-action-sidebar-thread-title],.truncate):not(:where([role=dialog] *,[role=listbox] *,[role=menu] *,pre *)){
- color:#211540!important;-webkit-text-fill-color:currentColor!important;text-shadow:none!important
+ color:var(--pr-ink,#211540)!important;-webkit-text-fill-color:currentColor!important;text-shadow:none!important
 }
-html body :is([data-composer-surface-variant],[data-composer-surface],.ice-input,form:has(#prompt-textarea)) :is([contenteditable],textarea,#prompt-textarea,[contenteditable] p,[contenteditable] span) {
+html:where(:scope) body :is([data-composer-surface-variant],[data-composer-surface],.ice-input,form:has(#prompt-textarea)) :is([contenteditable],textarea,#prompt-textarea,[contenteditable] p,[contenteditable] span) {
  caret-color:#511ba6!important;filter:none!important;text-shadow:none!important
 }
-html body :is([data-composer-surface-variant],[data-composer-surface],.ice-input,form:has(#prompt-textarea)) :is([data-placeholder],.is-empty,.is-editor-empty,[contenteditable] p)::before,
-html body :is([data-composer-surface-variant],[data-composer-surface],.ice-input,form:has(#prompt-textarea)) textarea::placeholder{
- color:#49386b!important;-webkit-text-fill-color:currentColor!important;text-shadow:none!important;filter:none!important;opacity:1!important
+html:where(:scope) body :is([data-composer-surface-variant],[data-composer-surface],.ice-input,form:has(#prompt-textarea)) :is([data-placeholder],.is-empty,.is-editor-empty,[contenteditable] p)::before,
+html:where(:scope) body :is([data-composer-surface-variant],[data-composer-surface],.ice-input,form:has(#prompt-textarea)) textarea::placeholder{
+ color:var(--pr-dim,#49386b)!important;-webkit-text-fill-color:currentColor!important;text-shadow:none!important;filter:none!important;opacity:1!important
 }
-html body :is([data-composer-surface-variant],[data-composer-surface],.ice-input,form:has(#prompt-textarea)) :is(button,[role=button]):not([role=menu] *,[role=dialog] *,[role=listbox] *){
+html:where(:scope) body :is([data-composer-surface-variant],[data-composer-surface],.ice-input,form:has(#prompt-textarea)) :is(button,[role=button]):not([role=menu] *,[role=dialog] *,[role=listbox] *){
  background-color:#ffffff80!important;box-shadow:inset 0 0 0 1px #58489f4d!important;border-radius:12px
 }
-html body :is([data-composer-surface-variant],[data-composer-surface],.ice-input,form:has(#prompt-textarea)) button:not(:disabled):hover{background-color:#fff!important}
-html body :is([data-composer-surface-variant],[data-composer-surface],.ice-input,form:has(#prompt-textarea))
+html:where(:scope) body :is([data-composer-surface-variant],[data-composer-surface],.ice-input,form:has(#prompt-textarea)) button:not(:disabled):hover{background-color:#fff!important}
+html:where(:scope) body :is([data-composer-surface-variant],[data-composer-surface],.ice-input,form:has(#prompt-textarea))
  :is(#composer-submit-button,[data-testid="send-button"],.send,button[aria-label="发送"],button[aria-label="发送消息"],button[aria-label="Start voice mode"],button[aria-label="启动语音模式"]){
  background:radial-gradient(ellipse at 27% 4%,#c6acf9 0%,#7145ba 24%,#4a238f 75%,#885ac9)!important;
  color:white!important;box-shadow:inset 0 0 0 1px #fff9,0 2px 5px #42207d60!important;border-radius:50%!important
 }
-html body :is([data-composer-surface-variant],[data-composer-surface],.ice-input,form:has(#prompt-textarea)) :is(#composer-submit-button,[data-testid="send-button"],.send,button[aria-label="发送"],button[aria-label="发送消息"],button[aria-label="Start voice mode"],button[aria-label="启动语音模式"]) :is(span,svg){color:white!important}
-html body :is([data-app-action-timeline-scroll],#thread,.ice-reply,[data-composer-surface-variant],.ice-input,[data-app-shell-titlebar],[data-window-titlebar]) button svg:not([fill="none" i])[fill]{fill:currentColor!important}
-html body :is([data-app-action-timeline-scroll],#thread,.ice-reply,[data-composer-surface-variant],.ice-input,[data-app-shell-titlebar],[data-window-titlebar]) :is(button,[role=button]) svg[stroke]:not([stroke=none]){stroke:currentColor!important}
-html body :is([data-app-action-timeline-scroll],#thread,.ice-reply,[data-composer-surface-variant],.ice-input) :is(button,[role=button]):not([aria-disabled=true],:disabled) svg{opacity:1!important}
-html body.off :is(.ice-input,.ice-nav) :is(a,span,textarea,button,svg){color:#fff!important}
+html:where(:scope) body :is([data-composer-surface-variant],[data-composer-surface],.ice-input,form:has(#prompt-textarea)) :is(#composer-submit-button,[data-testid="send-button"],.send,button[aria-label="发送"],button[aria-label="发送消息"],button[aria-label="Start voice mode"],button[aria-label="启动语音模式"]) :is(span,svg){color:white!important}
+html:where(:scope) body :is([data-app-action-timeline-scroll],#thread,.ice-reply,[data-composer-surface-variant],.ice-input,[data-app-shell-titlebar],[data-window-titlebar]) button svg:not([fill="none" i])[fill]{fill:currentColor!important}
+html:where(:scope) body :is([data-app-action-timeline-scroll],#thread,.ice-reply,[data-composer-surface-variant],.ice-input,[data-app-shell-titlebar],[data-window-titlebar]) :is(button,[role=button]) svg[stroke]:not([stroke=none]){stroke:currentColor!important}
+html:where(:scope) body :is([data-app-action-timeline-scroll],#thread,.ice-reply,[data-composer-surface-variant],.ice-input) :is(button,[role=button]):not([aria-disabled=true],:disabled) svg{opacity:1!important}
+html:where(:scope) body.off :is(.ice-input,.ice-nav) :is(a,span,textarea,button,svg){color:#fff!important}
 }
 
-/* Opal | Keep edit ink and selection independent of the client's dark theme. */
+/* Opal | Sidebar and window chrome. The client owns editor layout. */
 @media screen {
- html body:not(.off) :is([data-sidebar-navigation-root],.sidebar-navigation,#stage-slideover-sidebar,nav[aria-label="Chat history"],.ice-nav){
+ html:where(:scope) body:not(.off) :is([data-sidebar-navigation-root],.sidebar-navigation,#stage-slideover-sidebar,nav[aria-label="Chat history"],.ice-nav){
   background:var(--ice-cut)!important;box-shadow:inset -1px 0 #ffffffed,inset -4px 0 6px #a593da6b,3px 0 14px #10093044!important
  }
- html body:not(.off) :is([data-sidebar-navigation-root],.sidebar-navigation,#stage-slideover-sidebar,.ice-nav) :is(h2,h3,small,[role=heading]){
-  font-weight:600;color:#403063!important;letter-spacing:.03em;text-shadow:none!important
+ html:where(:scope) body:not(.off) :is([data-sidebar-navigation-root],.sidebar-navigation,#stage-slideover-sidebar,.ice-nav) :is(h2,h3,small,[role=heading]){
+  font-weight:600;color:var(--pr-section,#403063)!important;letter-spacing:.03em;text-shadow:none!important
  }
- html body :is([data-sidebar-navigation-root],.sidebar-navigation,#stage-slideover-sidebar,[data-app-action-sidebar-thread-row],[data-app-action-sidebar-thread-title],.sidebar-item,.ice-nav,[role=dialog],[role=alertdialog],[role=menu],[data-radix-popper-content-wrapper],dialog,aside,nav)
- :is(input:not([type]),input:is([type=text],[type=search]),textarea,[role=textbox],[contenteditable]:not([contenteditable=false])):not(#prompt-textarea,[data-composer-surface-variant] *),
- html body :is([data-app-shell-frame],#root) input:is(:not([type]),[type=text]):focus:not([data-composer-surface-variant] *,form:has(#prompt-textarea) *),
- html body :is(input,textarea,[contenteditable=true]):is([aria-label*="重命名"],[aria-label*="rename" i],[data-testid*="rename" i],[data-app-action-sidebar-thread-title]) {
-  color-scheme:light!important;background:#fff!important;color:#201343!important;-webkit-text-fill-color:#201343!important;caret-color:#5e16ba!important;
-  text-shadow:none!important;filter:none!important;opacity:1!important;box-sizing:border-box!important;min-width:0;max-width:100%;
-  border-radius:6px!important;box-shadow:inset 0 0 0 1px #6951ad,0 0 0 2px #f9f6ffff!important;
-  padding-inline:5px!important;letter-spacing:normal!important;
- }
- html body :is([data-sidebar-navigation-root],.sidebar-navigation,#stage-slideover-sidebar,.ice-nav,aside,nav,dialog,[role=dialog],[role=menu],[data-app-action-sidebar-thread-row])
- :is(input,textarea,[contenteditable=true],[contenteditable=plaintext-only],[role=textbox]):not(#prompt-textarea,[data-composer-surface-variant] *):focus{
-   outline:1px solid #6746bc!important;outline-offset:0!important
- }
- html body :is(nav,aside,dialog,.ice-nav,[role=dialog],[role=menu],[data-sidebar-navigation-root],[data-app-action-sidebar-thread-row],#stage-slideover-sidebar,.sidebar-navigation) :is([contenteditable]:not([contenteditable=false]),[role=textbox]) :is(span,div,p){
-  color:#201343!important;-webkit-text-fill-color:#201343!important;text-shadow:none!important;caret-color:#5e16ba!important
- }
- html body :is([data-app-shell-frame],#root,dialog,[role=dialog],.ice-nav,[role=menu]) :is(input,textarea,[contenteditable],[contenteditable] *,[role=textbox],[role=textbox] *)::selection{
-   background-color:#56369e!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:none!important
- }
- html body :is([data-app-action-sidebar-thread-selected=true],.sidebar-item[aria-current=page],#stage-slideover-sidebar a[aria-current=page],.ice-nav a[aria-current=page]):has(:is(input,textarea,[role=textbox],[contenteditable=true],[contenteditable=plaintext-only])){
-   background:var(--ice-white)!important
- }
- html body :is([data-app-action-sidebar-thread-selected=true],.sidebar-item,.ice-nav a) :is([data-app-action-sidebar-thread-title],.truncate):has(:is(input,textarea,[role=textbox],[contenteditable=true])){
-   padding-inline-end:0!important;overflow:visible!important
- }
- html body :is(input,textarea,[contenteditable],[role=textbox]):is([data-app-action-sidebar-thread-title],.truncate){padding-inline-end:5px!important}
- html body :is([data-app-shell-titlebar],#page-header,[data-app-shell-main-titlebar]):not(:has([data-app-action-timeline-scroll],.markdown,[data-message-author-role],#thread)){
+ html:where(:scope) body :is([data-app-shell-titlebar],#page-header,[data-app-shell-main-titlebar]):not(:has([data-app-action-timeline-scroll],.markdown,[data-message-author-role],#thread)){
    background:var(--face),linear-gradient(178deg,#e1daf9,#eeeafd 48%,#dad2f6)!important
  }
 }
 
 /* Top window chrome. Keep the drag target, caption controls and flyouts native. */
 @media screen {
- html body [data-pearl-chrome=row] {
+ html:where(:scope) body [data-pearl-chrome=row] {
    background:var(--face),linear-gradient(176deg,#fffdff,#dfd8fa 43%,#f1eeff 93%,#c5bbea)!important;
    box-shadow:inset 0 1px white!important
  }
- html body [data-pearl-chrome=outside]:not([data-pearl-chrome] *) {
+ html:where(:scope) body [data-pearl-chrome=outside]:not([data-pearl-chrome] *) {
    background:linear-gradient(176deg,#fffdff,#dfd8fa 43%,#f1eeff 93%,#c5bbea)!important
  }
- html body [data-pearl-chrome=part],html body [data-pearl-chrome=outside] [data-pearl-chrome=outside] {
+ html:where(:scope) body [data-pearl-chrome=part],html:where(:scope) body [data-pearl-chrome=outside] [data-pearl-chrome=outside] {
    background:transparent!important;box-shadow:none!important
  }
- html body [data-pearl-chrome],html body [data-pearl-chrome] :is(button,span,svg,div,[role=menuitem],[role=button]):not([role=menu] *,[role=menu],[role=dialog] *,[role=dialog],[data-radix-popper-content-wrapper] *) {
-   color:#24164c!important;-webkit-text-fill-color:currentColor!important;
+ html:where(:scope) body [data-pearl-chrome],html:where(:scope) body [data-pearl-chrome] :is(button,span,svg,div,[role=menuitem],[role=button]):not([role=menu] *,[role=menu],[role=dialog] *,[role=dialog],[data-radix-popper-content-wrapper] *) {
+   color:var(--pr-top,#24164c)!important;-webkit-text-fill-color:currentColor!important;
    text-shadow:none!important;--text-primary:#24164c;--text-secondary:#43396a;--color-text:#24164c
  }
- html body [data-pearl-chrome] :is(button,[role=button],[role=menuitem]):not([role=menu] *):hover,
- html body :is(button,[role=button],[role=menuitem])[data-pearl-chrome]:hover {background-color:#aa99ed66!important}
- html body [data-pearl-chrome] button:is([aria-label="关闭"],[aria-label="Close"]):hover{background-color:#ffa7bb!important}
+ html:where(:scope) body [data-pearl-chrome] :is(button,[role=button],[role=menuitem]):not([role=menu] *):hover,
+ html:where(:scope) body :is(button,[role=button],[role=menuitem])[data-pearl-chrome]:hover {background-color:#aa99ed66!important}
+ html:where(:scope) body [data-pearl-chrome] button:is([aria-label="关闭"],[aria-label="Close"]):hover{background-color:#ffa7bb!important}
+}
+
+/* A single value from the dock. At 0 the attribute is removed and all original
+   surfaces are untouched. Keep these rules inside the native dialog/edit guard. */
+@media screen and (forced-colors: none) {
+ html:where(:scope)[data-pearl-reading] {
+   --pr-amount:calc(var(--pearl-read) * 100%);
+   --ice-ink:color-mix(in srgb,#20184a,#0d1125 var(--pr-amount));
+   --pr-ink:color-mix(in srgb,#211540,#0b1021 var(--pr-amount));
+   --pr-dim:color-mix(in srgb,#49386b,#222538 var(--pr-amount));
+   --pr-section:color-mix(in srgb,#403063,#1f2136 var(--pr-amount));
+   --pr-title:color-mix(in srgb,#201745,#101128 var(--pr-amount));
+   --pr-top:color-mix(in srgb,#24164c,#101128 var(--pr-amount));
+   --pr-paper:rgba(250,251,255,calc(.68 * var(--pearl-read)));
+   --pr-pale:linear-gradient(var(--pr-paper),var(--pr-paper));
+   --pr-wall:rgba(6,11,22,calc(.40 * var(--pearl-read)));
+   --pr-facet:rgba(18,28,46,calc(.89 * var(--pearl-read)));
+   --pr-edge:color-mix(in srgb,#d9caff,#8392ae var(--pr-amount));
+   --pr-shade:rgba(6,11,21,calc(.86 * var(--pearl-read)));
+   --pr-rim:color-mix(in srgb,#fff,#647491 var(--pr-amount));
+ }
+ /* A single dimming layer per scrolling area, even if the message markup changes. */
+ html:where(:scope)[data-pearl-reading] body :is([data-app-action-timeline-scroll],#thread:not(:has([data-app-action-timeline-scroll]))):not(:is([data-app-action-timeline-scroll]) *) {
+   background-color:var(--pr-wall)!important;
+ }
+ html:where(:scope)[data-pearl-reading] body :is(.ice-reply,[data-message-author-role=assistant],.markdown:not([data-message-author-role] *, .ice-reply *, .markdown *)):not(pre *,[role=dialog] *,[data-user-message-bubble] *,[data-composer-surface-variant] *) {
+   background:linear-gradient(110deg,color-mix(in srgb,rgba(14,18,42,.81),#0c1526 var(--pr-amount)),color-mix(in srgb,rgba(20,22,53,.73),#111b2b var(--pr-amount)))!important;
+   box-shadow:0 0 0 9px color-mix(in srgb,rgba(15,19,44,.76),#0f1929 var(--pr-amount)),0 5px 20px 6px #080a1c29!important;
+ }
+ html:where(:scope)[data-pearl-reading] body :is([data-app-action-timeline-scroll],#thread,.ice-reply,[data-message-author-role=assistant],.markdown)
+ :is(p,li,h1,h2,h3,h4,h5,h6,td,th,strong,blockquote,summary,small,dt,dd,figcaption,.prose,.markdown,[data-app-action-timeline-item],.truncate):not(:where(pre *,code *,[contenteditable] *,[data-composer-surface-variant] *,#thread-bottom-container *)) {
+   text-shadow:0 1px 2px var(--pr-shade),0 0 4px var(--pr-shade)!important;
+ }
+ html:where(:scope)[data-pearl-reading] body :is([data-app-action-timeline-scroll],#thread,.ice-reply,[data-message-author-role=assistant])
+ :is(button:has(svg),[role=button]:has(svg),[data-testid*="file-card"],[data-testid*="attachment-card"],.ice-tool):not(:where(:hover,:disabled,[aria-disabled=true],[data-composer-surface-variant] *,form *,#thread-bottom-container *,[data-sidebar-navigation-root] *,pre *)) {
+   background-color:color-mix(in srgb,#222440eb,#0c1526 var(--pr-amount))!important;
+   box-shadow:inset 0 0 0 1px color-mix(in srgb,#dcd4ff69,#b8c6e0 var(--pr-amount))!important;
+ }
+
+ html:where(:scope)[data-pearl-reading] body :is([data-user-message-bubble],.user-message-bubble-color,[data-message-author-role=user] .whitespace-pre-wrap.ice-bubble):not([data-user-message-bubble] *) {
+   background:linear-gradient(var(--pr-facet),var(--pr-facet)),linear-gradient(119deg,#7353a9ed,#47366efd 55%,#7554a4e8)!important;
+   border-color:var(--pr-edge)!important;
+   box-shadow:inset 0 1px 1px var(--pr-rim),inset 0 -2px 3px color-mix(in srgb,#fff9,transparent var(--pr-amount)),inset 3px 0 4px color-mix(in srgb,#fff9,transparent var(--pr-amount)),inset -3px 0 4px color-mix(in srgb,#cfbfff,transparent var(--pr-amount)),0 5px 18px #10152335!important;
+ }
+ html:where(:scope)[data-pearl-reading] body:not(.off) :is([data-sidebar-navigation-root],.sidebar-navigation,#stage-slideover-sidebar,.ice-nav,nav[aria-label="Chat history"]){
+   background:var(--pr-pale),var(--ice-cut)!important
+ }
+ html:where(:scope)[data-pearl-reading] body :is([data-composer-surface-variant],form:has(#prompt-textarea) [data-composer-surface],form:has(#prompt-textarea):not(:has([data-composer-surface])),.ice-input) {
+   background:var(--edge),var(--pr-pale),var(--face),linear-gradient(#fff 0%,#b6a7e4 4%,#efeaff 9%,#ccc4f1 55%,#e6e2ff 89%,#af99ed 95%,white 99%)!important;
+ }
+ html:where(:scope)[data-pearl-reading] body :is([data-composer-surface-variant],[data-composer-surface],.ice-input,form:has(#prompt-textarea)) :is(button,[role=button]):not(:hover,:disabled,[aria-disabled=true],#composer-submit-button,[data-testid="send-button"],.send,[aria-label="发送"],[aria-label="发送消息"],[aria-label="Start voice mode"],[aria-label="启动语音模式"]) {
+   background-color:color-mix(in srgb,#ffffff80,white var(--pr-amount))!important;
+   box-shadow:inset 0 0 0 1px color-mix(in srgb,#58489f4d,#675884 var(--pr-amount))!important
+ }
+}
+
+
+}
+
+/* The wallpaper strip remains pale while editing. Its own controls must also stay dark. */
+@scope (html) to (:is(dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],[data-radix-popper-content-wrapper],[role="menu"],[role="listbox"],[data-app-action-timeline-scroll],.markdown,[data-composer-surface-variant],#thread)) {
+/* Share the menu ink with both top corners, even at reading level zero.
+   Style real controls only. Never create a second clickable window button. */
+@media screen and (forced-colors:none) {
+ html:where(:scope) body :is([data-right-window-controls],[data-pearl-action]) {
+   --text-primary:var(--pr-top,#24164c);
+   --text-secondary:var(--pr-top,#24164c);
+   --color-text:var(--pr-top,#24164c);
+   color:var(--pr-top,#24164c)!important;
+   -webkit-text-fill-color:currentColor!important;
+   text-shadow:none!important;
+ }
+ html:where(:scope) body [data-pearl-action]:not(:disabled,[aria-disabled=true]) {
+   color:var(--pr-top,#24164c)!important;
+   opacity:1!important;
+   background:transparent!important;
+   box-shadow:none!important;
+ }
+ /* A detached action row can float directly over the wallpaper. */
+ html:where(:scope) body [data-pearl-action=loose]:not(:disabled,[aria-disabled=true]) {
+   background:linear-gradient(176deg,#fffdff,#dfd8fa 43%,#f1eeff 93%,#c5bbea)!important;
+   border-radius:7px;
+ }
+ html:where(:scope) body [data-pearl-action]:not(:disabled,[aria-disabled=true]) :is(span,div,svg,svg *) {
+   color:var(--pr-top,#24164c)!important;
+   -webkit-text-fill-color:currentColor!important;
+ }
+ html:where(:scope) body [data-pearl-action]:not(:disabled,[aria-disabled=true]) svg {
+   opacity:1!important;
+ }
+ html:where(:scope) body [data-pearl-action] :is(svg,svg *)[stroke]:not([stroke="none" i],[stroke="transparent" i],[stroke^="url("]) {
+   stroke:currentColor!important;
+ }
+ html:where(:scope) body [data-pearl-action] :is(svg,svg *)[fill]:not([fill="none" i],[fill="transparent" i],[fill^="url("]) {
+   fill:currentColor!important;
+ }
+ html:where(:scope) body [data-pearl-action]:not(:disabled,[aria-disabled=true]):is(:hover,[aria-expanded=true],[data-state=open]) {
+   background-color:#aa99ed66!important;
+ }
+ html:where(:scope) body [data-pearl-action=loose]:not(:disabled,[aria-disabled=true]):is(:hover,[aria-expanded=true],[data-state=open]) {
+   background:#d4c9fb!important
+ }
+ html:where(:scope) body [data-pearl-action]:not(:disabled,[aria-disabled=true]):is([aria-label="关闭"],[aria-label="Close"],[aria-label="关闭窗口"],[aria-label="Close window"]):hover {
+   background:#ffa7bb!important;
+ }
+ html:where(:scope) body [data-pearl-action]:focus-visible {outline:2px solid #6746bc!important;outline-offset:-2px}
+}
 }

@@ -38,11 +38,11 @@ function menuPath(){
 function crown(path){
  if(typeof path!=='string'||!/^html body( > [a-z][a-z0-9-]*:nth-child\(\d+\)){1,16}$/.test(path))return '';
  const root=path+':not([data-app-shell-frame]):not(:has([data-app-shell-frame],[data-app-action-timeline-scroll],[data-message-author-role],.markdown,[data-composer-surface-variant],#thread,[contenteditable=true],[data-sidebar-navigation-root])):is(header,[role=menubar],[data-window-titlebar],[data-app-shell-application-menu-bar=true],[data-app-shell-titlebar-strip],[data-app-shell-main-titlebar],:has([role=menubar],[role=menuitem],[data-radix-menubar-trigger],button,[data-right-window-controls]))';
- const guard=':not([role=menu],[role=menu] *,[role=dialog],[role=dialog] *,[role=listbox],[role=listbox] *,[data-radix-popper-content-wrapper],[data-radix-popper-content-wrapper] *)';
- return '\n'+root+'{--aurora-top:painted!important;--opal-row:full!important;color:#24164c!important;background:var(--face),linear-gradient(174deg,#faf9ff,#e1d9ff 42%,#ede8ff)!important;box-shadow:inset 0 1px white!important;--text-primary:#24164c;--text-secondary:#43396a}'+
- root+' :is(div,nav,header,span,button,[role=button],[role=menubar],[role=menuitem],svg)'+guard+'{color:#24164c!important;-webkit-text-fill-color:currentColor!important;text-shadow:none!important}'+
+ const guard=':not([role=menu],[role=menu] *,[role=dialog],[role=dialog] *,[role=listbox],[role=listbox] *,[data-radix-popper-content-wrapper],[data-radix-popper-content-wrapper] *,[data-pearl-action],[data-pearl-action] *)';
+ return '\n'+root+'{--aurora-top:painted!important;--opal-row:full!important;color:var(--pr-top,#24164c)!important;background:var(--face),linear-gradient(174deg,#faf9ff,#e1d9ff 42%,#ede8ff)!important;box-shadow:inset 0 1px white!important;--text-primary:#24164c;--text-secondary:#43396a}'+
+ root+' :is(div,nav,header,span,button,[role=button],[role=menubar],[role=menuitem],svg)'+guard+'{color:var(--pr-top,#24164c)!important;-webkit-text-fill-color:currentColor!important;text-shadow:none!important}'+
  root+' :is(div,nav,header,[role=menubar],button:not(:hover),[data-app-shell-application-menu-bar]):not(:hover:is(button,[role=button]))'+guard+'{background:transparent!important;box-shadow:none!important}'+
  root+' :is(button,[role=menuitem]):hover'+guard+'{background-color:#aa99ed66!important}'+
- root+' button:is([aria-label="关闭"],[aria-label="Close"]):hover{background-color:#ffa7bb!important}';
+ root+' button:is([aria-label="关闭"],[aria-label="Close"]):hover'+guard+'{background-color:#ffa7bb!important}';
 }
 module.exports={menuPath,crown};

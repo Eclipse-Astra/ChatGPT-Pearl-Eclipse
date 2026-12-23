@@ -21,7 +21,7 @@ function mountCrystal(level,emit){
  #toggle.compact{width:30px;height:30px;padding:0;border-radius:11px}
  #toggle.compact span{display:none}
  svg{width:18px;height:19px;flex:none}
- #panel{position:absolute;bottom:calc(100% + 10px);left:0;width:211px;max-height:calc(100vh - 88px);overflow:auto;pointer-events:auto;padding:12px 9px 9px;border-radius:17px;border:1px solid white;box-shadow:0 12px 32px #0c063b55,inset 0 -3px 5px #baabe878,inset 0 2px 2px white;background:linear-gradient(148deg,#ffffffb3 12%,transparent 13% 78%,#fff8 79%,transparent 80%),linear-gradient(165deg,#f7f6ff,#ddd4ff 60%,#f3eeff)}
+ #panel{position:absolute;bottom:calc(100% + 10px);left:0;width:min(227px,calc(100vw - 16px));max-height:calc(100vh - 88px);overflow:auto;pointer-events:auto;padding:12px 9px 9px;border-radius:17px;border:1px solid white;box-shadow:0 12px 32px #0c063b55,inset 0 -3px 5px #baabe878,inset 0 2px 2px white;background:linear-gradient(148deg,#ffffffb3 12%,transparent 13% 78%,#fff8 79%,transparent 80%),linear-gradient(165deg,#f7f6ff,#ddd4ff 60%,#f3eeff)}
  h3{font-size:14px;margin:0 8px 9px;letter-spacing:.08em;display:flex;align-items:center;justify-content:space-between}
  small{font-size:10px;letter-spacing:.2em;color:#695592;font-weight:600}
  #panel button{width:100%;justify-content:flex-start;gap:10px;padding:8px 10px;border-radius:10px;margin:2px 0;font-size:14px;letter-spacing:.04em;min-height:36px}
@@ -29,7 +29,23 @@ function mountCrystal(level,emit){
  #panel button[aria-pressed=true]{background:linear-gradient(#fff,#efeaff 54%,#fff);box-shadow:inset 0 0 0 1px #fffc,0 1px 6px #45268338;font-weight:600}
  #panel button[aria-pressed=true]:after{content:'✓';color:#643bb5;font-weight:bold;margin-left:auto}
  i{font:19px/1 'Segoe UI Symbol',sans-serif;width:22px;color:#6440a5;text-align:center}
- #panel button:last-child{border-top:1px solid #ad9bcd77;margin-top:6px}
+ #panel > button:last-child{border-top:1px solid #ad9bcd77;margin-top:6px}
+ #reading{padding:11px 9px 6px;margin:7px 0 0;border-top:1px solid #a99ac869}
+ .read-head,.read-ends{display:flex;align-items:center;gap:6px}
+ .read-head{min-height:24px;line-height:1.25;font-size:13px;font-weight:600;color:#221b43}
+ .read-head output{color:#48327c;font-size:12px;font-variant-numeric:tabular-nums}
+ #panel #restore{width:auto;min-height:24px;margin:0 0 0 auto;border:1px solid #8a73bb55;color:#423165;font-size:12px;letter-spacing:0;padding:2px 7px;border-radius:8px;font-weight:500}
+ #panel #restore:not(:disabled):hover{background:#fff}
+ .read-ends{justify-content:space-between;color:#504469;font-size:11px}
+ #clarity{display:block;pointer-events:auto;touch-action:pan-y;-webkit-app-region:no-drag;cursor:pointer;appearance:none;width:100%;height:26px;margin:2px 0 0;background:transparent;border:0;padding:0;outline-offset:1px;border-radius:5px}
+ #clarity:focus-visible{outline:2px solid #6239b7}
+ #clarity::-webkit-slider-runnable-track{height:5px;border-radius:6px;background:linear-gradient(90deg,#64429f var(--pos),#b3a7d2 var(--pos));box-shadow:inset 0 1px 2px #2e1e5436,0 1px 0 #fffc}
+ #clarity::-webkit-slider-thumb{appearance:none;width:15px;height:15px;margin-top:-5px;border:2px solid #fff;border-radius:50%;background:radial-gradient(circle at 36% 24%,#ecedff,#997cce 32%,#4a2980 82%);box-shadow:0 0 0 1px #6b5293,0 2px 4px #3121534a}
+ #clarity:hover::-webkit-slider-thumb,#clarity:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 1px #593e8c,0 0 0 4px #7855cb30}
+ #reading:has(:disabled){opacity:.74}
+ #reading :disabled{cursor:default}
+ @media (forced-colors:active){#clarity,#clarity::-webkit-slider-thumb{appearance:auto}#clarity::-webkit-slider-runnable-track{background:Canvas;border:1px solid CanvasText}#clarity::-webkit-slider-thumb{background:Highlight;border-color:ButtonText}}
+
  @media (forced-colors:active){#toggle,#panel{background:Canvas;color:CanvasText;border:1px solid CanvasText}}
  `);
  shadow.adoptedStyleSheets=[style];
@@ -44,7 +60,7 @@ function mountCrystal(level,emit){
  const panel=add(shadow,'div');panel.id='panel';panel.hidden=true;panel.setAttribute('role','group');panel.setAttribute('aria-label','选择皮肤');
  add(add(panel,'h3','皮肤'),'small','ECLIPSE');
  const choices={},names=['暂停主题','经典','月光','太阳'];
- function sync(v){level=String(v);try{paintTop()}catch{}schedule();button.title='皮肤 · '+names[level];for(const key of Object.keys(choices))choices[key].setAttribute('aria-pressed',String(key===level))}
+ function sync(v){level=String(v);renderReading();try{paintTop()}catch{}schedule();button.title='皮肤 · '+names[level];for(const key of Object.keys(choices))choices[key].setAttribute('aria-pressed',String(key===level))}
  function close(back=false){panel.hidden=true;button.setAttribute('aria-expanded','false');if(back)button.focus({preventScroll:true})}
  for(const v of ['1','2','3','0']){
    const b=choices[v]=add(panel,'button');b.type='button';
@@ -54,20 +70,179 @@ function mountCrystal(level,emit){
  function show(){place();panel.hidden=false;button.setAttribute('aria-expanded','true');choices[level]?.focus({preventScroll:true})}
  button.onclick=()=>panel.hidden?show():close(true);
  const events=new AbortController();
+ // Readability is local to this browser profile, independent of the launcher brightness.
+ const key='eclipse.pearl.readability.v1';
+ const reading=add(panel,'div');reading.id='reading';
+ const line=add(reading,'div');line.className='read-head';
+ const label=add(line,'label','阅读清晰度');label.htmlFor='clarity';
+ const meter=add(line,'output');meter.setAttribute('for','clarity');
+ const reset=add(line,'button','还原');reset.type='button';reset.id='restore';
+ reset.setAttribute('aria-label','恢复默认阅读清晰度');
+ const range=add(reading,'input');range.type='range';range.id='clarity';
+ range.min='0';range.max='100';range.step='1';
+ const legend=add(reading,'div');legend.className='read-ends';
+ add(legend,'span','原样');add(legend,'span','高对比');
+ range.setAttribute('aria-description','向右增强文字、气泡和控件对比度，保留壁纸原图。');
+ const root=document.documentElement;
+ function renderReading(){
+   const n=Number(range.value), enabled=level!=='0';
+   range.disabled=reset.disabled=!enabled;
+   const pct=n+'%';
+   range.style.setProperty('--pos',pct);
+   meter.textContent=enabled?pct:'已暂停';
+   range.setAttribute('aria-valuetext',n?pct+' 对比增强':'原样，0%');
+   if(enabled&&n){
+     root.style.setProperty('--pearl-read',String(n/100));
+     root.setAttribute('data-pearl-reading','');
+   }else clearReading();
+ }
+ function clearReading(){
+   root.style.removeProperty('--pearl-read');
+   root.removeAttribute('data-pearl-reading');
+ }
+ function readValue(v){
+   range.value=/^(?:100|[1-9]?\d)$/.test(v??'')?v:'0';
+   renderReading();
+ }
+ function saveReading(){try{localStorage.setItem(key,range.value)}catch{}}
+ let saved;
+ try{saved=localStorage.getItem(key)}catch{}
+ readValue(saved);
+ range.oninput=renderReading;
+ range.onchange=()=>{renderReading();saveReading()};
+ reset.onclick=()=>{readValue('0');saveReading();range.focus({preventScroll:true})};
+ window.addEventListener('storage',e=>{if(e.key===key||e.key===null)readValue(e.newValue)},{signal:events.signal});
+ panel.insertBefore(reading,choices['0']);
  document.addEventListener('pointerdown',e=>{if(!panel.hidden&&!e.composedPath().includes(host))close()},{capture:true,signal:events.signal});
  document.addEventListener('focusin',e=>{if(!panel.hidden&&e.target!==host)close()},{signal:events.signal});
  shadow.addEventListener('keydown',e=>{
    if(e.key==='Escape'){close(true);e.preventDefault();e.stopPropagation();return}
-   if(!panel.hidden&&['ArrowDown','ArrowUp'].includes(e.key)){
-    const list=[...panel.querySelectorAll('button')];list[(list.indexOf(shadow.activeElement)+(e.key==='ArrowDown'?1:3))%4].focus();e.preventDefault();
+   if(e.target===range){e.stopPropagation();return}
+   if(!panel.hidden&&Object.values(choices).includes(e.target)&&['ArrowDown','ArrowUp'].includes(e.key)){
+    const list=[...panel.querySelectorAll(':scope > button')];list[(list.indexOf(shadow.activeElement)+(e.key==='ArrowDown'?1:3))%4].focus();e.preventDefault();
    }
  });
  document.body.append(host);
  // The drag region can be entirely transparent, flanked by two unrelated controls.
  // Paint the empty space on the wallpaper itself. Never add a pointer overlay.
- const marked=new Set();
- const root=document.documentElement;
+ // The Windows titleBarOverlay paints its own glyphs above the web view.
+ // Draw three decorative facets in the OS-reserved area only. No caption
+ // hit targets, drag regions, IPC or OS settings are created or modified.
+ const band=document.createElement('div');
+ band.id='eclipse-caption-crystals';
+ band.setAttribute('aria-hidden','true');
+ band.inert=true;
+ const faces=band.attachShadow({mode:'open'});
+ const cut=new CSSStyleSheet();
+ cut.replaceSync(`
+  :host{
+    all:initial!important;display:grid!important;position:fixed!important;
+    inset:0 0 auto auto!important;z-index:99!important;
+    width:var(--pearl-cap-width,calc(100vw - env(titlebar-area-x,0px) - env(titlebar-area-width,100vw)))!important;
+    height:var(--pearl-cap-height,env(titlebar-area-height,0px))!important;
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    grid-template-rows:100%!important;align-items:center!important;justify-items:center!important;
+    overflow:hidden!important;pointer-events:none!important;user-select:none!important;
+    direction:ltr!important;contain:strict!important;
+    --cut:polygon(16% 0,84% 0,100% 24%,100% 76%,84% 100%,16% 100%,0 76%,0 24%);
+    --core:linear-gradient(154deg,#6b599c,#4a3a74 53%,#392d62);
+    --edge:linear-gradient(140deg,#7960b1,#e3d9ff 31%,#7360a3 56%,#39235e 84%,#bfa9ec);
+  }
+  :host([hidden]){display:none!important}
+  i{position:relative;display:block;width:85%;height:80%;clip-path:var(--cut);
+    pointer-events:none;background:var(--edge)}
+  i::before,i::after{content:"";position:absolute;inset:1px;clip-path:var(--cut);pointer-events:none}
+  i::before{background:var(--core)}
+  i::after{background:
+    linear-gradient(135deg,#f6eeff73,transparent 19%) no-repeat,
+    linear-gradient(28deg,#a585e84d 15%,transparent 16% 82%,#e2d2ff47 83%),
+    linear-gradient(158deg,transparent 75%,#241b4e40 76%),
+    linear-gradient(180deg,#fcfaff40,transparent 20% 88%,#ede3ff4d);
+    box-shadow:inset 0 1px #f0e7ff88}
+  @media(prefers-color-scheme:light){
+    :host{--core:linear-gradient(152deg,#decefe,#c4afe9 46%,#bba5e5);--edge:linear-gradient(145deg,#705493,#a28cc4 45%,#634885)}
+  }
+  @media(forced-colors:active),print{ :host{display:none!important} }
+ `);
+ faces.adoptedStyleSheets=[cut];
+ for(let i=0;i<3;i++)faces.appendChild(document.createElement('i'));
+ band.hidden=true;
+ document.body.appendChild(band);
+ const overlay=navigator.windowControlsOverlay;
+ const highContrast=window.matchMedia('(forced-colors: active)');
+ function hideCaps(){
+   if(!band.hidden)band.hidden=true;
+ }
+ function paintCaps(w,end){
+   if(level==='0'||document.fullscreenElement||highContrast.matches||!document.querySelector('[data-app-shell-frame]')){hideCaps();return}
+   let rect=null;
+   try{if(overlay?.visible)rect=overlay.getTitlebarAreaRect()}catch{}
+   const vw=window.innerWidth||w;
+   const geometry=rect&&Number.isFinite(rect.width)&&rect.width>0&&Number.isFinite(rect.height)&&rect.height>0;
+   const left=geometry?rect.x+rect.width:0;
+   const width=geometry?vw-left:0;
+   const height=geometry?rect.height:0;
+   if(geometry&&(rect.y>2||rect.y< -2||rect.x>2||rect.x< -2||width<60||width>420||height<16||height>90)){
+     hideCaps();return;
+   }
+   // Custom HTML caption buttons use the usual dark ink, not the native gems.
+   const rightEdge=geometry?left:vw-140;
+   for(const el of actions){
+     if(el.getAttribute('data-pearl-action')!=='bar')continue;
+     const r=el.getBoundingClientRect();
+     if(r.right>rightEdge+2&&r.left<vw&&r.top<(height||end)-3&&r.bottom>3){hideCaps();return}
+   }
+   if(!geometry&&overlay?.visible===false){hideCaps();return}
+   // env(titlebar-area-*) falls back to a zero-area strip in ordinary browsers.
+   for(const [prop,n] of [['--pearl-cap-width',width],['--pearl-cap-height',height]]){
+     const value=geometry?n+'px':'';
+     if(band.style.getPropertyValue(prop)!==value)band.style.setProperty(prop,value);
+   }
+   if(band.hidden)band.hidden=false;
+ }
+
+ const marked=new Set(), actions=new Set();
+ // Keep both ends of the title bar in the same palette. Some builds render
+ // the conversation actions in a separate, otherwise unlabelled row.
+ function markActions(nodes){
+   for(const n of actions)if(!nodes.has(n)){n.removeAttribute('data-pearl-action');actions.delete(n)}
+   for(const [n,kind] of nodes){
+     if(n.getAttribute('data-pearl-action')!==kind)n.setAttribute('data-pearl-action',kind);
+     actions.add(n);
+   }
+ }
+ function paintActions(w,end,omit){
+   const inBar='[data-pearl-chrome],[data-app-shell-application-menu-bar=true],[data-right-window-controls],[data-window-titlebar],[role=menubar],[data-app-shell-titlebar-strip]';
+   const inHeader='[data-app-shell-titlebar],[data-app-shell-main-titlebar],[data-app-shell-inline-titlebar],#page-header';
+   const match='button,[role=button],[role=menuitem]';
+   const candidates=new Set(document.querySelectorAll(':is('+inBar+','+inHeader+') :is('+match+'),:is('+match+')[data-pearl-chrome]'));
+   // A detached toolbar has no stable class. Probe the top-right band only.
+   if(w>290)for(let x=w-14;x>=Math.max(w*.58,w-164);x-=17){
+     const n=document.elementFromPoint(x,end+19)?.closest(match);
+     if(n)candidates.add(n);
+   }
+   const nodes=new Map(),detached=[];
+   for(const n of candidates){
+     if(n.closest(omit+',form,[role=alertdialog],[role=tooltip],[popover],.ice-input,[role=tree]'))continue;
+     const r=n.getBoundingClientRect();
+     if(r.width<10||r.width>110||r.height<10||r.height>54||r.top< -3||r.bottom>end+57)continue;
+     if(r.bottom<=end+2&&n.closest(inBar)){
+       if(r.left>w-230||n.closest('[data-right-window-controls]')||n.closest('[role=menubar]')||r.left<128)nodes.set(n,'bar');
+       continue;
+     }
+     if(r.left<Math.max(w*.54,w-212)||r.width>54||!n.querySelector('svg')||n.querySelector('img,video,canvas'))continue;
+     const header=n.closest(inHeader);
+     if(header&&!header.querySelector(omit)&&!header.matches('[data-app-shell-frame]'))nodes.set(n,'header');
+     else if(r.top>=end-3&&r.top<=end+21)detached.push(n);
+   }
+   // Never restyle a lone floating button or an item in the conversation.
+   if(detached.length>=2)for(const n of detached)nodes.set(n,'loose');
+   markActions(nodes);
+ }
+
  function clearTop(){
+   hideCaps();
+   markActions(new Map());
    for(const n of marked)n.removeAttribute('data-pearl-chrome');
    marked.clear();root.style.removeProperty('--pearl-bar');
  }
@@ -114,6 +289,8 @@ function mountCrystal(level,emit){
      if(n.getAttribute('data-pearl-chrome')!==kind)n.setAttribute('data-pearl-chrome',kind);
      marked.add(n);
    }
+   paintActions(w,end,omit);
+   paintCaps(w,end);
  }
  let queued=false;
  function place(){
@@ -144,7 +321,7 @@ function mountCrystal(level,emit){
    host.hidden=hide;if(hide&&!panel.hidden)close();
    host.style.left=left+'px';host.style.bottom=bottom+'px';
    const clearance=lifted?W-left-8:width;
-   panel.style.left=Math.max(8-left,Math.min(0,clearance-214,W-left-222))+'px';
+   panel.style.left=Math.max(8-left,Math.min(0,clearance-230,W-left-235))+'px';
    panel.style.maxHeight=Math.max(64,H-bottom-55)+'px';
  }
  function schedule(){if(!queued){queued=true;requestAnimationFrame(place)}}
@@ -152,7 +329,10 @@ function mountCrystal(level,emit){
  watch.observe(document.documentElement);
  const timer=setInterval(schedule,1000);
  window.addEventListener('resize',schedule,{signal:events.signal});
- function destroy(){clearTop();events.abort();watch.disconnect();clearInterval(timer);host.remove()}
+ overlay?.addEventListener?.('geometrychange',schedule,{signal:events.signal});
+ document.addEventListener('fullscreenchange',schedule,{signal:events.signal});
+ highContrast.addEventListener('change',schedule,{signal:events.signal});
+ function destroy(){clearReading();clearTop();band.remove();events.abort();watch.disconnect();clearInterval(timer);host.remove()}
  host.crystal={sync,destroy,pending:''};sync(level);place();return 'ready';
 }
 if(typeof module!=='undefined')module.exports=mountCrystal;
